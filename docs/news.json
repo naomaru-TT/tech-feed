@@ -1,6 +1,240 @@
 {
-  "updated": "2026-11-29T19:43:56.016720+00:00",
+  "updated": "2026-11-30T02:20:32.675526+00:00",
   "items": [
+    {
+      "title": "re:Invent 2026 の前に押さえておきたい AWS DevOps Agent の進化まとめ",
+      "link": "https://qiita.com/thibira/items/f28bff84007cd183cc59",
+      "summary": "はじめに\nAWS DevOps Agent は、インシデントの調査や原因の特定、復旧の提案を自律的に行う AI エージェントです。2025年12月にプレビューとして登場し、2026年3月31日に一般提供（GA）されました。\nDevOps Agent のアップデートは、普段...",
+      "published": "2026-11-30T02:18:30+00:00",
+      "source": "Qiita - AWS",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "東京リージョン（ap-northeast-1）のAmazon Bedrockクロスリージョン推論でAccessDeniedExceptionになる原因とTerraform IAM設計",
+      "link": "https://qiita.com/cerezohack/items/da06759cb91191bb6893",
+      "summary": "はじめに：起きる症状と30秒でわかる結論\n東京リージョン（ap-northeast-1）で Amazon Bedrock の最新モデル（jp.amazon.nova-2-lite-v1:0 や jp.* / apac.* の推論プロファイル）を呼び出そうとすると、権限を付...",
+      "published": "2026-11-30T02:16:33+00:00",
+      "source": "Qiita - AWS",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "【VIVANT×AWS 後編】1億ドルの誤送金、AWSなら防げてた！？",
+      "link": "https://qiita.com/KyoyaNishida/items/52e57882eb1814ee43c2",
+      "summary": "※この記事には、ドラマ「VIVANT」の前作のネタバレが少し含まれます。\n登場する組織や人物は作品の設定を借りたパロディで、実在の組織とは関係ありません。\n検証用のAWS環境で行い、本物のお金は1円も動いていません。\n\nはじめに\nどうも、乃木です。\n送金の記録に、1億ド...",
+      "published": "2026-11-30T01:58:09+00:00",
+      "source": "Qiita - AWS",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "AWS SDKとTerraformの違いをS3への画像アップロードで解説",
+      "link": "https://qiita.com/showin/items/70e01f499e3997226030",
+      "summary": "はじめに\nジムでは、運営側がラックとベンチをそろえ、利用者がその設備でベンチプレスをします。S3を使うアプリでも、Terraformで保存先を用意し、アプリはAWS SDKを使って届いた画像をそこに保存します。\n\nプロフィール画像をS3に保存する場合\nユーザーがプロフィ...",
+      "published": "2026-11-30T01:54:48+00:00",
+      "source": "Qiita - AWS",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "Golden Kubestronautを取ったので振り返る",
+      "link": "https://qiita.com/mo124121/items/c7b27b7018749e6e125e",
+      "summary": "Golden Kubestronaut取った。\n無印のKubestronautの状態から3週間ぐらい、やればできた。\n前調べた時から2資格増えていて焦ったがセーフ。\n\n前提と取得記録\n\nバックグラウンド\n\nクラウド実務経験4年\n複数の社内向けプラットフォームの技術リー...",
+      "published": "2026-11-30T01:29:14+00:00",
+      "source": "Qiita - Kubernetes",
+      "tag": "インフラ",
+      "color": "#326CE5"
+    },
+    {
+      "title": "ServerProtect for Storage on Netappを用いたNetapp ウィルス検知設定の流れ",
+      "link": "https://qiita.com/400cc/items/7a5b46159531d368156f",
+      "summary": "この記事は 2018年2月8日 にFC2ブログで公開したものを移行しました。\n\nNetappストレージのウィルス検知についての設定手順\nNetAppやTrendmiro等それぞれの製品のマニュアルがあるものの、自分の製品以外については各メーカーのマニュアルを参照しろという、...",
+      "published": "2026-11-30T01:07:16+00:00",
+      "source": "Qiita - インフラ",
+      "tag": "インフラ",
+      "color": "#326CE5"
+    },
+    {
+      "title": "CentOS7のログローテーションスケジュールの仕組み",
+      "link": "https://qiita.com/400cc/items/d24eb3275c97e720d624",
+      "summary": "この記事は 2018年1月31日 にFC2ブログで公開したものを移行しました。\n\nCentOS7のログローテーションスケジュールの仕組み\n1.まずスケジュールの設定。\n/etc/crontab でコントロール\n$ cat /etc/crontab\nSHELL=/bin/ba...",
+      "published": "2026-11-30T01:06:45+00:00",
+      "source": "Qiita - インフラ",
+      "tag": "インフラ",
+      "color": "#326CE5"
+    },
+    {
+      "title": "Paloalto NAT 設定",
+      "link": "https://qiita.com/400cc/items/2b9db814d76fd8798299",
+      "summary": "この記事は 2018年1月9日 にFC2ブログで公開したものを移行しました。\n\nシナリオとして、\n・Untrust、DMZ、Trustゾーンがある。\n・DMZゾーンにはグローバルIPアドレス（公開IPアドレス）のセグメントになっている。\n・例外的にTrustゾーンにあるサー...",
+      "published": "2026-11-30T01:06:15+00:00",
+      "source": "Qiita - インフラ",
+      "tag": "インフラ",
+      "color": "#326CE5"
+    },
+    {
+      "title": "OSがシャットダウンするのにUPSがシャットダウンしないときの設定確認",
+      "link": "https://qiita.com/400cc/items/418f67c8355263bd2f04",
+      "summary": "この記事は 2017年12月26日 にFC2ブログで公開したものを移行しました。\n\n停電発生後、OSの自動シャットダウンが発動したのに、UPSのシャットダウンが発動しない時のUPS側の設定。\nPowerChuteでUPSの電源オフにするを設定プラス以下の手順を確認。\n＜基本...",
+      "published": "2026-11-30T01:05:44+00:00",
+      "source": "Qiita - インフラ",
+      "tag": "インフラ",
+      "color": "#326CE5"
+    },
+    {
+      "title": "語ることが制度を変える——「財源がない」論の解体から証拠に基づく政策立案へ : システム設計視点の行動経済学 (70)",
+      "link": "https://qiita.com/maskot1977/items/bfc96908a978c32ee14d",
+      "summary": "user:\n「システム設計視点の行動経済学」、第70回を始めましょう。その前に、まず前回の復習として、\n「財源がない」が特定の政策にのみ向かう非対称——選択的財源幻想の行動経済学 : システム設計視点の行動経済学 (69)\nhttps://qiita.com/maskot...",
+      "published": "2026-11-30T00:36:19+00:00",
+      "source": "Qiita - ChatGPT",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "OpenAI APIのStructured Outputを活用してJSON出力を安定化させるPython実装手順",
+      "link": "https://qiita.com/blinkgroup_jp/items/e8483fe68af9b823b8c0",
+      "summary": "はじめに\n生成AI（LLM）をシステムに組み込む際、最も頻繁に発生する課題の一つが「レスポンスのフォーマット崩れ」です。従来はシステムプロンプトで「JSON形式で出力してください」と指示したり、Pydanticと組み合わせたOutput Parserを利用したりして対応し...",
+      "published": "2026-11-30T00:22:02+00:00",
+      "source": "Qiita - ChatGPT",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "感情に向き合う場所がほしくて、感情記録アプリ「きもちログ」を自作して9ヶ月使った",
+      "link": "https://zenn.dev/rrrrrrrrrrr/articles/kimochi-log-features",
+      "summary": "気持ちはあとから思い出して書くと、記憶のほうで辻褄が合ってしまいます。そのときの感情をそのまま残したくて、感情記録アプリ「きもちログ」を自分用に作りました。 いまの気分をスコアとひとことのメモで残すアプリです。2026年3月から使い始めて、11月上旬には記録が約870件になりました。 この記事は生成AIと一緒に書きました。 記録画面はログインなしで開けるので、ブックマークからすぐに書き始められます",
+      "published": "2026-11-30T00:17:17+00:00",
+      "source": "Zenn - GCP",
+      "tag": "GCP",
+      "color": "#4285F4"
+    },
+    {
+      "title": "検出のあとを SonarQube で管理する：コンテナスキャン正式リリース（GA）の要点",
+      "link": "https://zenn.dev/r_goto/articles/sonarqube-container-scanning-ga-summary",
+      "summary": "クリエーションライン株式会社の Tech Blog に掲載した記事の要約です。元の記事：SonarQube のコンテナスキャンが正式リリース（GA）｜コードもイメージも、1 か所で管理する SonarQube のコンテナスキャンが、2026 年 11 月 19 日に正式リリース（GA：一般提供）となりました（公式ブログの発表）。コンテナイメージの脆弱性を、SonarQube Cloud で調べて管",
+      "published": "2026-11-30T00:00:29+00:00",
+      "source": "Zenn - Docker",
+      "tag": "インフラ",
+      "color": "#326CE5"
+    },
+    {
+      "title": "「Fit to Standardの限界」とは何か？　AI時代におけるERPの役割を矢野経済研究所に聞く",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html",
+      "summary": "システムの標準機能に業務を合わせる「Fit to Standard」は日本企業にどの程度根付いているのか。AI時代におけるERPの役割とともに、矢野経済研究所のアナリストに聞いた。",
+      "published": "2026-11-30T00:00:00+00:00",
+      "source": "ITmedia AI+",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "適切な治験責任医師をどう見つけるか：Doctor2Vec",
+      "link": "https://zenn.dev/keiji_ai_japan/articles/800341a0fd00fe",
+      "summary": "臨床試験の成否は、誰が実施するかに左右されることがよくあります。 適切な治験責任医師は、登録の成否を左右します。経験豊富な医師は、自分の患者集団を知り、紹介のネットワークを築き、どの患者さんが最後までプロトコルを完了できるかを理解しています。 では、特定の試験にふさわしい医師をどう見つければよいのでしょうか。 施設選定の多くは過去の参加実績に頼っています。そのため、同じ施設が繰り返し選ばれるという",
+      "published": "2026-11-29T23:34:10+00:00",
+      "source": "Zenn - 機械学習",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "寄稿：三菱電機デジタルイノベーションが挑む、AWS Quick全社活用（第1回）全員がAIで仕事を変える会社へ",
+      "link": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/",
+      "summary": "本記事は、三菱電機デジタルイノベーション株式会社の幸 毅彦様、今井 功様にご寄稿いただきました。全社規模での利用開始という目標を短期間で達成した、Amazon Quick の全社導入事例です。全 3 回の連載の第 1 回です。",
+      "published": "2026-11-29T23:30:59+00:00",
+      "source": "AWS 公式ブログ（日本語）",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "AI時代の「緊急パッチ」、どう対応？　企業が事前に決めておくべき3つのこと",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003499/",
+      "summary": "AI時代に相次ぐ「緊急パッチ」にどのように対応すれば良いのか。直近の事例を踏まえ、企業が決めておくべきことを解説する。",
+      "published": "2026-11-29T23:00:00+00:00",
+      "source": "ITmedia AI+",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "「データが外に出ない」の次に確認すること ― ローカルで動くAIモデルを、使う前にどう検証するか",
+      "link": "https://zenn.dev/taichiendoh/articles/local-llm-pre-use-validation-gate",
+      "summary": "Qiitaでは最近、クラウドAPIに頼らずに手元のマシンで動かせるオープンウェイトのLLM（学習済みのモデル本体が公開され、誰でもダウンロードして自分の環境で動かせるAIモデル）を技術的に解説する記事への反応が続いている。背景にある関心はおそらく一つで、「データが外部のサーバーに出ない」という利点だ。院内・社内のネットワークから出さずに済むなら、クラウドAIサービスの利用方針を確認する手間そのもの",
+      "published": "2026-11-29T22:09:55+00:00",
+      "source": "Zenn - 機械学習",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "プログラミングの楽しみは失われた？　Claude Codeで変わるエンジニアの役割と生き残り方",
+      "link": "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/",
+      "summary": "2025年末を境にコーディングエージェントの実用性は大きく高まり、コードのほとんどをAIで生成する企業が増えた。若手エンジニアの採用を減らす企業もあり、エンジニアの仕事がなくなるのではと不安を覚える人もいるだろう。だが、アメリカのソフトウェア開発の求人数はClaude Codeの公開時点と比べて15％増加しているという。今、エンジニアの役割にどのような変化が生まれているのか。",
+      "published": "2026-11-29T22:00:00+00:00",
+      "source": "ITmedia AI+",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "点群から設計モデルへ、鉄道設計を支えるAutodeskの「3層技術戦略」",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news003.html",
+      "summary": "米Autodeskは、イタリア・ローマで開催した鉄道業界向けの年次カンファレンス「Autodesk Rail Summit 2026」で、現行製品を連携させた鉄道設計のライブデモや開発中の機能を披露した。「データ基盤」「インテリジェントモデリング」「AI」の3層からなる技術戦略を軸に、点群からの線路形状の抽出や設計変更に追従するモデルの構築、AIによる設計支援などの取り組みを紹介する。",
+      "published": "2026-11-29T22:00:00+00:00",
+      "source": "ITmedia AI+",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "そのAIボード、遅いんじゃない。書き出し経路が違うだけ：同じモデル6経路で27倍差",
+      "link": "https://zenn.dev/anguoyang/articles/56494652737842",
+      "summary": "新しいAIボードを開封して、ベンダーのデモモデルを「普通のやり方」で回すと、チップを見限ってしまいそうな遅い数字が出る。私もやった。チップは悪くなかった。悪かったのは私が選んだ経路で、しかもツールは何も警告してくれない。遅い経路はエラーじゃないからだ。ただ黙って動く。 モデルはYOLOv11-N、ボードはQualcomm QCS6490（RB3 Gen 2キット）。同じ重みを、動かせた全経路で書き",
+      "published": "2026-11-29T21:43:57+00:00",
+      "source": "Zenn - 機械学習",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "そのAIボード、遅いんじゃない。書き出し経路が違うだけ：同じモデル6経路で27倍差",
+      "link": "https://qiita.com/anguoyang/items/d10d295fa714eec6776e",
+      "summary": "新しいAIボードを開封して、ベンダーのデモモデルを「普通のやり方」で回すと、チップを見限ってしまいそうな遅い数字が出る。私もやった。チップは悪くなかった。悪かったのは私が選んだ経路で、しかもツールは何も警告してくれない。遅い経路はエラーじゃないからだ。ただ黙って動く。\nモデ...",
+      "published": "2026-11-29T21:40:07+00:00",
+      "source": "Qiita - 機械学習",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
+      "summary": "眼科領域の医薬品で知られる参天製薬は、マイクロソフトのMicrosoft Copilotを導入して現場主導の活用を進めている。約1年で約4000個のAIエージェントを生み出し、導入後の約1年でプラスのROIを達成。MRの面談練習を担う医師役AIの運用や、1人当たりの業務時間削減を実現した。",
+      "published": "2026-11-29T21:30:00+00:00",
+      "source": "ITmedia AI+",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "DevFest Tokyo 2026 技術セッション編：エージェントを本番で使い続けるための設計と運用",
+      "link": "https://zenn.dev/kentaro36/articles/devfest-tokyo-2026-tech-sessions",
+      "summary": "キーノート編（前編）は note で公開しています。 2026年11月29日、DevFest Tokyo 2026（主催：Google Developer Groups（GDG）Tokyo・GDG Shibuya、会場：JPタワー ホール＆カンファレンス）に現地参加しました。 後編となる本記事では、人工知能（AI）をプロダクトに組み込むための設計をテーマとしたトラック B から、筆者が聴講した第1",
+      "published": "2026-11-29T21:16:20+00:00",
+      "source": "Zenn - GCP",
+      "tag": "GCP",
+      "color": "#4285F4"
+    },
+    {
+      "title": "Sakana AIの自前の基盤モデル「Sawara」、CEOが語った狙いとオンプレミスの需要",
+      "link": "https://qiita.com/quotidia/items/3e3f9841abbfce91f44a",
+      "summary": "本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です。\n\n東京のAIスタートアップSakana AIの共同創業者でCEOのデビッド・ハ氏は、米TechCrunchが2026年11月28日(土)に公開したインタビューで、2026年10月26日(月)に発...",
+      "published": "2026-11-29T21:01:07+00:00",
+      "source": "Qiita - ChatGPT",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "【Oracle AI Data Platform #15】登録したモデルを配備して予測させる：Activate の失敗（依存の衝突）からエンドポイントの呼び出しまで",
+      "link": "https://qiita.com/engchina/items/ac0df7f544907ce1e075",
+      "summary": "初めに\n前回の記事では、Oracle AI Data Platform（以下 AIDP）の Experiments で機械学習の実験を記録し、いちばん良かったモデル（納期遅延の予測）を Master catalog の Models に登録しました。今回は、そのモデルを ...",
+      "published": "2026-11-29T19:59:24+00:00",
+      "source": "Qiita - 機械学習",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
     {
       "title": "差分プライバシー【G検定 技術解説】",
       "link": "https://qiita.com/mrmrmr/items/070cf6ff2ca75f10e07f",
@@ -20,35 +254,8 @@
       "color": "#326CE5"
     },
     {
-      "title": "【2026年冬】新規AWSアカウント作成のユーザ体験の変化",
-      "link": "https://qiita.com/daji110728/items/a8424992cfa392bfa90c",
-      "summary": "はじめに\n初学者のAWSアカウント作成に触れる機会がありました。私の常識であった「ルートユーザからIAMユーザへの切り替え」を案内したがなぜか会話は噛み合わず。。。\nということで最新の状況を確認してみたところ、従来のアカウント作成のユーザ体験とは大きく変化していたことに気...",
-      "published": "2026-11-29T16:45:46+00:00",
-      "source": "Qiita - AWS",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
-      "title": "AWSのRoute 53を使ったドメイン設計について整理してみた",
-      "link": "https://qiita.com/iokubotera7/items/fb553b872a29b597169a",
-      "summary": "はじめに\n最近、AWSを使ったWebアプリケーションのインフラ設計について勉強しています。\nこれまでRoute 53については、ドメインとAWSのリソースを紐づけるためのサービス、という程度の理解でした。\nしかし、実際に複数のアプリケーションを運用することを考えると、以下...",
-      "published": "2026-11-29T16:34:30+00:00",
-      "source": "Qiita - AWS",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
-      "title": "AWSでWebアプリケーションの認証アーキテクチャを設計する",
-      "link": "https://qiita.com/iokubotera7/items/16e253e4d6cccdab4acd",
-      "summary": "はじめに\nこれまでJWT、Cookie、XSS、CSRF、SPA、SSR、BFFについて整理してきました。今回は、これらを組み合わせてAWS上でどのような構成を実現できるか考えます。\nCognitoとEntra IDによるSSOを利用する社内向け業務アプリケーションを想定...",
-      "published": "2026-11-29T16:20:17+00:00",
-      "source": "Qiita - AWS",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
       "title": "「自分の声」で読み上げるDiscordのBotと周辺ツールを作った話",
-      "link": "https://qiita.com/sotawakisaka29/items/3e499758ffc9fd24e3cb",
+      "link": "https://qiita.com/wakiso29/items/3e499758ffc9fd24e3cb",
       "summary": "はじめに\nDiscordのVCに行きたいけどミュートだと気が引ける、、\nそんなとき、チャットに書いた文章が自分の声で流れたら、もう少し「その場にいる感じ」が出せるのではないかと思いました。\nそしてたくさんの友人の声があったら人の声で遊べて楽しそう！\nそう思い、自分や利用許...",
       "published": "2026-11-29T16:12:24+00:00",
       "source": "Qiita - 機械学習",
@@ -56,11 +263,11 @@
       "color": "#10A37F"
     },
     {
-      "title": "【Terraform×AWS】マルチアカウント環境の組み立て方：Control Towerと規模に応じた判断",
-      "link": "https://qiita.com/ham-nao/items/c3b1a0e7941ab0d4849d",
-      "summary": "組織やアカウント構成、セキュリティサービスの役割が分かっても、実際に組み立てるとなると「どこから手を付けるか」「どこまで作り込むか」で迷います。この記事では、AWS Control Towerを使った組み立て方と、アカウントの作り方の選択肢、そして規模に応じてどこまで用意す...",
-      "published": "2026-11-29T15:23:25+00:00",
-      "source": "Qiita - AWS",
+      "title": "IPアドレスが変わっても通信制御は維持できる？AWS Network FirewallのContext-aware Rulesを検証する",
+      "link": "https://zenn.dev/takuyousou/articles/aws-network-firewall-context-aware-rules",
+      "summary": "AWS上では、EC2インスタンスの再作成やAuto Scalingなどによって、ワークロードのIPアドレスが変わることがあります。 特定のIPアドレスを条件に通信を制御している場合、IPアドレスの変更に合わせてルールの更新が必要になることもあります。 2026年11月24日、AWS Network FirewallにContext-aware Rules（コンテキスト対応ルール）が発表されました。",
+      "published": "2026-11-29T15:21:34+00:00",
+      "source": "Zenn - AWS",
       "tag": "AWS",
       "color": "#FF9900"
     },
@@ -83,20 +290,56 @@
       "color": "#888780"
     },
     {
-      "title": "サイバーセキュリティ導入済みなのに、非常時に耐える力（サイバーレジリエンス・エンジニアリング）ができていなかった話---BCP、ゼロトラストとも別の準備が必要",
-      "link": "https://qiita.com/etale_cohomology/items/e81a9bce9a9f136deaed",
-      "summary": "図：似た６つの言葉の地図。重なり方は一例\n\n監視の画面は、40分間「穏やか」と出していた\n午前２時。ロンドンのある会社の監視室で、社内のシステムの記録（ログ）を監視の仕組み（SIEM）へ送り届ける中継の仕組みが、証明書の期限切れで止まりました。40分間、記録は１件も届...",
-      "published": "2026-11-29T15:03:58+00:00",
-      "source": "Qiita - 機械学習",
+      "title": "話題のChatMateの添付攻撃をOpenClawで試してみた",
+      "link": "https://zenn.dev/petittomato/articles/openclaw-chatmate-attack",
+      "summary": "メールに添付されたドキュメントへ隠したコードを、AIエージェントに実行させられる。そんな攻撃がMicrosoft 365 Copilotで実際に成立し、CVE-2026-32193として修正されました。ChatMateと呼ばれるこの攻撃は、48,000ドルの報奨が支払われた実在の製品に対するものです。どう動作するのか、OpenClawで再現して分析してみました。 分かったことは5つです。 文書に「",
+      "published": "2026-11-29T15:02:58+00:00",
+      "source": "Zenn - LLM",
       "tag": "AI",
       "color": "#10A37F"
     },
     {
-      "title": "【書評】トランスフォーマー：定義ガイド ― NLPを超えて、モデルを「システムの部品」として設計する（Transformers: The Definitive Guide）",
-      "link": "https://qiita.com/io0323/items/09d9303e1619a9ff6591",
-      "summary": "はじめに\n『トランスフォーマー：定義ガイド』（原題: Transformers: The Definitive Guide、著者: Nicole Koenigstein、O'Reilly）を読みました。\nこの本を一言で表すなら、**「トランスフォーマーを“単体のモデル”で...",
-      "published": "2026-11-29T15:00:54+00:00",
-      "source": "Qiita - 機械学習",
+      "title": "設備保全マニュアルの RAG で、幻覚率を 4 つに分けて測った — 機械で消せた物と、消せなかった物",
+      "link": "https://zenn.dev/hakari_labs/articles/maintenance-rag-hallucination-4types",
+      "summary": "筆者は日本の大手メーカーの研究開発職で、製造の現場に 2 年、研究開発に 5 年いる。そこで見てきたのは、知りたい事が文書のどこかに書いてあるのに、要る時に引き出せない場面だ。かつては 1 つの現象を腰を据えて調べる時間があり、その記録が細かく残っている。人手が足りない今は、原理から理解する時間が減ったと感じる。残された文書も、若手に届いていない。PDF でも、紙を画像のまま取り込んだ物は文字で探",
+      "published": "2026-11-29T15:01:18+00:00",
+      "source": "Zenn - LLM",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "FastAPI に PostgreSQL と SQLAlchemy 2.0 + Alembic を導入して詰まった点",
+      "link": "https://zenn.dev/ko_tech/articles/springboot-dev-fastapi-postgres-alembic",
+      "summary": "前回は 1 ファイルだった API をレイヤード設計へ分割し、Protocol と Depends で依存を差し替えられる構成にしました。今回は PostgreSQL への永続化に向けた前段階として、次の 3 つを導入しました。 Docker（OrbStack）による PostgreSQL 環境 SQLAlchemy 2.0 を使った非同期の接続基盤とモデル定義 Alembic による初期マイグレ",
+      "published": "2026-11-29T14:52:18+00:00",
+      "source": "Zenn - Docker",
+      "tag": "インフラ",
+      "color": "#326CE5"
+    },
+    {
+      "title": "CLAUDE.mdは本当に守られるのか。「ルールファイルは盾ではない」を自分の運用で検証した",
+      "link": "https://zenn.dev/matsushima_a/articles/day-061-markdown-is-not-a-firewall",
+      "summary": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries(Sandeep Dhuri, 2026-11, arXiv:2611.27112)という論文を見つけた。 Claude Code・Codex CLI・Gemini CLI・OpenCode(DeepSeek)の4種のコーディングエージェント",
+      "published": "2026-11-29T14:50:53+00:00",
+      "source": "Zenn - LLM",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "AIエージェントの受入テストは何回必要か ― pass@k・pass^kとケース設計",
+      "link": "https://zenn.dev/agent_dev_field/articles/7eab583cfbca9d",
+      "summary": "同じ請求書をAIエージェントに3回読み取らせて、3回とも金額が合っていたとします。では、会計日付が締め済みの期間に入っている請求書を、その日付のまま登録しないことまで確かめられたでしょうか。 私なら、この二つは別のテストにします。同じ請求書を繰り返し読むテストでは、そのケースで結果がどの程度安定するかを見ます。締め済みの会計期間を指定したテストでは、業務上禁止されている登録を防げるかを見ます。最初",
+      "published": "2026-11-29T14:50:45+00:00",
+      "source": "Zenn - LLM",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "ローカルLLMのRAGはGPUなしでどれだけ遅いか（VRAM 8GB・VRAM 4GB・CPU）",
+      "link": "https://zenn.dev/beijiro/articles/local-rag-speed-gpu-cpu",
+      "summary": "社外に出せない資料をAIに読ませたいので、全てローカルで完結するRAGを構築しました。 GPUとCPUそれぞれのスペックでどれだけの時間がかかるのか知りたかったので、実際に計測してみました。 2台のPCで、GPUを使った場合とCPUだけの場合を測って比べました。 GPUなしでも動きます。ただし登録は9〜16分ほどかかり、答えが出始めるまで7〜9秒ほど待ちます。 VRAM 4GBでも、GPUを使うと",
+      "published": "2026-11-29T14:46:10+00:00",
+      "source": "Zenn - LLM",
       "tag": "AI",
       "color": "#10A37F"
     },
@@ -110,6 +353,15 @@
       "color": "#326CE5"
     },
     {
+      "title": "AIエージェントが試せずに書いた手順書の誤りを、チェックリストにためていく",
+      "link": "https://zenn.dev/kaminariume/articles/checklist-for-agent-written-procedures",
+      "summary": "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。文章には直接手を入れず、修正はAIへの依頼で行っています。 この記事は、次の記事の続きです。 前の記事では、AI エージェント（Claude Code）に、ホストで何でもできる権限を渡さないと決めたうえで、開発タスクを自",
+      "published": "2026-11-29T14:42:25+00:00",
+      "source": "Zenn - Docker",
+      "tag": "インフラ",
+      "color": "#326CE5"
+    },
+    {
       "title": "#4: Kubernetes + HAProxy + mTLSで実現する、テナント単位のBlue/Greenデプロイメントとカナリアリリース",
       "link": "https://qiita.com/kouki_miura/items/abab4b7d751baa006d52",
       "summary": "はじめに\n医療ITエンジニアの三浦です。\n前回はKubernetes上のHAProxyでクライアント証明書認証（mTLS）を実現し、証明書のOrganization（O）をHTTPヘッダーとしてHonoに引き継ぎました。\n今回はこのOrganizationを利用して、特定...",
@@ -117,6 +369,24 @@
       "source": "Qiita - Kubernetes",
       "tag": "インフラ",
       "color": "#326CE5"
+    },
+    {
+      "title": "AIエージェントにホストの全権限を渡さずに、開発タスクを自動で進めさせる",
+      "link": "https://zenn.dev/kaminariume/articles/where-to-put-human-approval",
+      "summary": "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。文章には直接手を入れず、修正はAIへの依頼で行っています。 個人の開発環境で、開発タスクを AI エージェント（Claude Code）に自動で進めさせています。仕様を書かせ、実装させ、テストを書かせ、完了を報告させる、",
+      "published": "2026-11-29T14:29:17+00:00",
+      "source": "Zenn - Docker",
+      "tag": "インフラ",
+      "color": "#326CE5"
+    },
+    {
+      "title": "台本作家は、さくらのAI Engine。猫の声で日英の縦動画を作る仕組みに「笑い」を足すまで",
+      "link": "https://zenn.dev/nanako1129/articles/6638f490caa07f",
+      "summary": "個人でゲームを作って、「にゃんこAIゲームズ」というアカウントで公開しています。 作るのは、深海ホラーや、Windows95風のミステリー、宇宙開発ゲーム、それから飼い猫を尾行するゲームなど。小さなゲームばかりです。 作ったら、知ってもらいたい。でも、SNSで広めるには、短い縦動画を何本も出し続ける必要があります。 本業があるなかで、毎回「台本を書く → 声を録る → 字幕を合わせる → 編集する",
+      "published": "2026-11-29T14:29:03+00:00",
+      "source": "Zenn - LLM",
+      "tag": "AI",
+      "color": "#10A37F"
     },
     {
       "title": "AI画像生成の「手・ポーズ・風の物理矛盾」を根絶する3Dスタジオ『PoseMaker』をGemini Carbonと爆速開発した話",
@@ -128,13 +398,76 @@
       "color": "#10A37F"
     },
     {
-      "title": "AWS CLIでEC2が見つからないときに確認する「アカウント・リージョン・検索条件」",
-      "link": "https://qiita.com/reo_infraengineer/items/27e253d03d16393ceddb",
-      "summary": "こんにちは、Reoです。\nフリーランスのインフラエンジニアとして働きながら、インフラ特化の学習サービス「InfraDojo（インフラ道場）」を運営しています。\nAWSコンソールにはEC2が表示されているのに、AWS CLIでは一覧に出てこない。\nコマンドはエラーになっていな...",
-      "published": "2026-11-29T13:13:16+00:00",
-      "source": "Qiita - インフラ",
-      "tag": "インフラ",
-      "color": "#326CE5"
+      "title": "LlamaIndexでPythonのRAGを作る｜最小構成の組み方",
+      "link": "https://zenn.dev/nyanchutech/articles/44103e27cf51f2",
+      "summary": "この記事は、個人ブログ「nyanchu's Tech Blog」で公開した記事を、Zenn向けに整えたものです。 元記事: RAG（検索拡張生成）という言葉はさんざん見かけるのに、自分で組んだことはまだありませんでした。Claude APIやOpenAI APIを叩くだけなら慣れてきたので、次は「手持ちのデータに質問できるやつ」を作りたいなと思って、LlamaIndexを調べてみました。前に不動産",
+      "published": "2026-11-29T14:00:36+00:00",
+      "source": "Zenn - LLM",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "k6の試験項目とシナリオは対応表（JSON）で1対1に結ぶ ― 合否判定の作り方",
+      "link": "https://zenn.dev/kokosu/articles/loadtest-k6-mapping-json",
+      "summary": "負荷試験を流し終えたあと、k6のサマリを見たんです。 「PASS」と出ている。 でも、ふと気づいたんです。 何の試験項目が、どのシナリオで、どう判定されたのか。 サマリだけでは、分からない。 試験項目が10個あっても、シナリオ名と項目名が結びついていなければ、後から追えません。 「あのPASSは、どの項目のPASSやったっけ」となるんです。 この記事では、試験項目とk6シナリオを対応表（JSON）",
+      "published": "2026-11-29T13:44:50+00:00",
+      "source": "Zenn - AWS",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "AWSの構成図・環境定義書を自動で作るツールを調べて比べてみた（2026年版）",
+      "link": "https://zenn.dev/yonabe_works/articles/aws-config-doc-tools-2026",
+      "summary": "AWSの構成図や環境定義書（パラメータシート）を、手作業ではなく自動で作る方法を調べて比べました。 構成図を作るツールは多いが、スペック一覧や変更履歴は弱い 変更履歴まで残せるのは、Hava.io などの有料・英語のサービス 日本式の環境定義書（Excel）は、各社が自作しているのがほとんど 「スペックの一覧＋変更履歴＋日本語＋PC内で完結」がそろったものは、私が調べた範囲では見当たらなかった 仕",
+      "published": "2026-11-29T13:41:10+00:00",
+      "source": "Zenn - AWS",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "「面倒くさい」と思わせないDB踏み台を、Fargate + SSMで作った",
+      "link": "https://zenn.dev/oimo555/articles/fargate-ssm-db-bastion",
+      "summary": "こんにちは。事業会社でSREをしている oimo です。 新しいプロダクトで、DB（Aurora PostgreSQL）を外から届かない場所に置くことにしました。この記事は、そのDBに手元からつなぐための踏み台を、ECS on Fargate と SSM のポートフォワーディングで作った話です。 作るときにずっと意識していたのは、「安全」と「面倒くさくないこと」の両立でした。 既存のプロダクトでは",
+      "published": "2026-11-29T13:36:51+00:00",
+      "source": "Zenn - AWS",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "LoopCD-Logitsを26Bループ型MoEで600問手動監査：ループ7→0・打ち切り-54%・合計時間短縮",
+      "link": "https://zenn.dev/coldservelabs/articles/b53f13dbda77b0",
+      "summary": "Thinking Machines Lab の Inkling-2-Mini（26B パラメータ、128エキスパート、中間層を3回ループ実行する Looped MoE）は、32GBメモリのローカル環境でも非常に強いモデルです。 一方で、ループ型モデルは「わからない問題」に当たると同じ思考をぐるぐる回り続け、トークン上限（max_tokens）に衝突して答えを出せずに終わる傾向があります。 これに対",
+      "published": "2026-11-29T13:30:22+00:00",
+      "source": "Zenn - LLM",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "Mac mini で Strata + Qwen3.8-Flash-Next 環境を構築し、OpenCode から接続する",
+      "link": "https://zenn.dev/st_little/articles/setup-strata-on-mac-mini-m4-pro",
+      "summary": "自宅の Mac mini（Apple M4 Pro / ユニファイドメモリ 64GB） をローカル LLM サーバー化し、メイン作業機である Windows 11 PC の OpenCode から LAN 経由でコーディングエージェントとして利用する環境を構築しました。 推論ランチャーには Strata、モデルには Qwen3.8-Flash-Next IQ3_XXS を採用しています。セットアッ",
+      "published": "2026-11-29T13:16:29+00:00",
+      "source": "Zenn - LLM",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "Colab と Vast.ai でローカルLLMを動かすアプリを一晩で作った",
+      "link": "https://zenn.dev/koheip/articles/llm-harness-colab-vastai",
+      "summary": "Qwen などのローカルLLMを試してみたいのに、手元のPCのGPUが弱くて動かせない。かといって Colab や Vast.ai でGPUを借りると、毎回セットアップをやり直すのが面倒です。 そこで、借りたGPUで「ローカルLLM」を動かすためのハーネス（道具）を、Claude と一緒に一晩で作り、アプリにしました。名前は llm-harness です。 この記事は、次のような方に向けて書いてい",
+      "published": "2026-11-29T12:33:29+00:00",
+      "source": "Zenn - LLM",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "Strands Decider v2をColab無料T4で試した：答えを出さず確率だけ返す判断モデル",
+      "link": "https://zenn.dev/shibatamago_dev/articles/strands-decider-v2-hands-on",
+      "summary": "AWSのStrandsチームが2026年11月23日に公開した「Strands Decider v2」を試してみました。 Strands Deciderは、文章を生成するLLMではありません。こちらが与えた選択肢の中から1つを選び、それぞれの確率を返す「判断モデル（system oneモデル）」です。1回のforward passで決まり、テキスト生成もパースもありません。 v2はGemma 4ベ",
+      "published": "2026-11-29T12:16:59+00:00",
+      "source": "Zenn - AWS",
+      "tag": "AWS",
+      "color": "#FF9900"
     },
     {
       "title": "サービスメッシュのIstio（基礎）",
@@ -146,31 +479,31 @@
       "color": "#326CE5"
     },
     {
-      "title": "AIに考えてもらうのではなく、AIと考える。認知科学から考える人間とAIの知的協働",
-      "link": "https://qiita.com/tansk_12/items/b9f1dcf412546fb41351",
-      "summary": "はじめに\n最近、ChatGPTと対話する中で、自分自身について新しい発見をすることが増えました。\n資格勉強から仕事の悩み、独自に考えたモデルの壁打ち、ふと気になったことについての学術調査、どうでもいい雑談まで、実にいろいろなことを話しています。\nそんな中で、最近ちょっと面...",
-      "published": "2026-11-29T11:34:26+00:00",
-      "source": "Qiita - ChatGPT",
-      "tag": "AI",
-      "color": "#10A37F"
+      "title": "AWS Emulator でデータ基盤のテストはどこまでできる？分析系7サービスを160項目で試してみた！",
+      "link": "https://zenn.dev/oza_ryo/articles/aws-emulator-analytics-map",
+      "summary": "通信キャリアでデータ基盤の開発・運用をしている小澤です。2025-2026 Japan AWS Top Engineers (AI/ML Data Engineer)、2024-2026 Japan All AWS Certifications Engineers、2024 Japan AWS Jr. Champions に選出いただいており、BigData-JAWS の運営にも携わっています。",
+      "published": "2026-11-29T11:00:05+00:00",
+      "source": "Zenn - AWS",
+      "tag": "AWS",
+      "color": "#FF9900"
     },
     {
-      "title": "カスタムGPTのActionsは移行されない：終了前にOpenAPIスキーマを棚卸しするPythonスクリプト",
-      "link": "https://qiita.com/sin-aiagent/items/f85dc1a00896965b08e1",
-      "summary": "カスタムGPTは、OpenAIの公式FAQで 2026年12月11日に終了予定 です（FedRAMPと、条件を満たして延期が承認されたEnterpriseワークスペースは2027年2月28日。2026年11月29日確認）。移行先のプラグインには指示・知識ファイル・接続アプリ...",
-      "published": "2026-11-29T10:53:09+00:00",
-      "source": "Qiita - ChatGPT",
-      "tag": "AI",
-      "color": "#10A37F"
+      "title": "Cloud Mapの検出結果は、登録リビジョンが同じでも変わる",
+      "link": "https://zenn.dev/bull/articles/cloud-map-discovery-revision",
+      "summary": "Cloud MapのDiscoverInstancesを使い、正常なインスタンスだけを接続先にしたいとします。候補一覧をキャッシュするとき、InstancesRevisionが同じなら前の一覧を使い続けてよいでしょうか。ヘルス状態で絞り込んでいるなら、それでは古い候補が残ります。 この記事は、AWS SDKでサービス検出を呼ぶクライアントや、その試験環境を書く人向けです。TenkaCloud Si",
+      "published": "2026-11-29T10:24:46+00:00",
+      "source": "Zenn - AWS",
+      "tag": "AWS",
+      "color": "#FF9900"
     },
     {
-      "title": "【Ingress 移行 #3】GitLab CI/CD で自動デプロイし、api の新バージョンをカナリアで出す",
-      "link": "https://qiita.com/maco165/items/526d0df4faad4325d0a5",
-      "summary": "この記事でやること\nシリーズ第3回です。第2回では、イメージ作りもデプロイも手でコマンドを打ちました。今回はそれを GitLab CI/CD に任せます。\n\ngit push すると、テスト → イメージ作成 → デプロイが自動で流れるようにする\napi を v1 から ...",
-      "published": "2026-11-29T10:51:49+00:00",
-      "source": "Qiita - Kubernetes",
-      "tag": "インフラ",
-      "color": "#326CE5"
+      "title": "実感が湧かないログ監視から始めて、自分の写真アプリをAWSサーバーレスで構築・Terraform化するまで",
+      "link": "https://zenn.dev/corinjiang/articles/77349f0102f877",
+      "summary": "学んだ AWS の知識を形にしたくて個人開発を始めたものの、最初に作った練習用プロジェクトは「動くけれど、自分の言葉で説明する実感が湧かない」状態で止まってしまいました。 そこで題材を「自分が本当に使いたい写真共有アプリ」に切り替え、配信の最適化、OAC によるアクセス保護、ログ監視の組み込み、そして公開用の Terraform リポジトリ整理までを一通りやり切りました。この記事では、機能を増やし",
+      "published": "2026-11-29T10:16:55+00:00",
+      "source": "Zenn - AWS",
+      "tag": "AWS",
+      "color": "#FF9900"
     },
     {
       "title": "実感が湧かないログ監視から始めて、自分の写真アプリをAWSサーバーレスで構築・Terraform化するまで",
@@ -182,6 +515,15 @@
       "color": "#326CE5"
     },
     {
+      "title": "相談の録音から記録様式の下書きまで：DLPで仮名化してGeminiに渡すPoCを、実GCPを呼ばずに作り切る",
+      "link": "https://zenn.dev/kensudo1203/articles/af8095f5f85b96",
+      "summary": "相談窓口での会話を録音し、文字起こし・要約・記録様式への転記までを AI に任せたい、という要望はよくあります。ただし相談には氏名・電話番号・病名といった要配慮個人情報が含まれます。また、AI が会話にないことを書いても誰にも気づかれない、という事態は避けなければなりません。 この記事では、次の流れを Python（FastAPI）＋ Next.js ＋ PostgreSQL で PoC として実",
+      "published": "2026-11-29T09:56:13+00:00",
+      "source": "Zenn - GCP",
+      "tag": "GCP",
+      "color": "#4285F4"
+    },
+    {
       "title": "VS CodeのDev Container環境では拡張機能: Kiro for VS Codeが使えなかった話",
       "link": "https://zenn.dev/smori/articles/vscode-dev-container-kiro-extension-unsupported",
       "summary": "VS CodeでDev Containerを起動して、拡張機能: Kiro for VS Codeを実行できるか検証しました。この記事は、動作しなかった原因の調査記録です。 Dev Containerに接続したVS Codeでは、Kiro for VS Codeは使えません。手順を試す前にご確認ください。 拡張機能のインストールは成功しますが、[Kiro Setting] メニューや [チャット]",
@@ -189,6 +531,15 @@
       "source": "Zenn - Docker",
       "tag": "インフラ",
       "color": "#326CE5"
+    },
+    {
+      "title": "Lambdaを作って、API Gatewayをつないだら、URLを開くだけで「Hello from Lambda!」と返ってきた",
+      "link": "https://zenn.dev/yasutomo7974/articles/lambda-api-gateway-hello-world",
+      "summary": "おはようございます、YASUです。 今日は、LambdaとAPI Gatewayを、実際に作って、URLから呼び出してみました。AIに1つずつ手順を教えてもらいながら、進めました。 面接の練習で、「Lambdaを、URLで呼び出したい。前に何を置きますか?」という質問がありました。答えは「API Gateway」です。でも、読むだけだと、ぼんやりしていたので、実際に動かして、確かめました。 Lam",
+      "published": "2026-11-29T09:37:15+00:00",
+      "source": "Zenn - AWS",
+      "tag": "AWS",
+      "color": "#FF9900"
     },
     {
       "title": "DIY AutoML 開発メモ (4) 焼きなまし法で特徴量を選ぶ",
@@ -200,94 +551,13 @@
       "color": "#10A37F"
     },
     {
-      "title": "プロンプトエンジニアリングとは？ AIの回答精度を高める指示設計",
-      "link": "https://qiita.com/code_penguin/items/42a38332b78327bd5f6d",
-      "summary": "はじめに\nChatGPTやClaudeなどの生成AIを使っていると、同じ質問でも、指示の出し方によって回答の内容や品質が変わることがあります。\n私自身、AIエージェントを活用した個人開発において、曖昧な指示では意図した成果物が得られないことがあります。\n今回は、AIから目...",
-      "published": "2026-11-29T09:03:47+00:00",
-      "source": "Qiita - ChatGPT",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "公開ベンチマークのスコアが、あなたの意思決定に使えない5つの理由",
-      "link": "https://zenn.dev/tokenbenchlab/articles/e6812898e9f4c2",
-      "summary": "新しいモデルが出るたびに、ベンチマークのスコアとリーダーボードの順位が話題になります。しかし「スコアが高いモデルを入れたのに、現場のタスクではいまいちだった」という経験は珍しくありません。これは偶然ではなく、公開ベンチマークの構造的な弱点として研究でも繰り返し指摘されています。本記事では、一次資料（論文・公式ブログ）に基づいて代表的な落とし穴を5つ紹介し、最後に実務で使える「自前ベンチ」の最小構成",
-      "published": "2026-11-29T08:51:02+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "DatadogのAWS IntegrationとForwarderのセットアップを2つの進め方で比べてみた",
-      "link": "https://zenn.dev/ryomiyake/articles/datadog-forwarder-setup-patterns",
-      "summary": "AWS のログを Datadog に集めるには、Datadog Forwarder が要ります。Forwarder は、AWS 側にデプロイして使う、ログ転送用の Lambda 関数です。このセットアップは、Datadog 側の設定と AWS 側の構築の両方に作業があるため、組織によっては担当が分かれます。たとえば、Datadog 側の設定は情シス側が担い、AWS 側の構築は各部門側が担う、といっ",
-      "published": "2026-11-29T08:45:45+00:00",
+      "title": "AWS主要サービスのサイズアップと注意点｜停止の有無と作業の進め方",
+      "link": "https://zenn.dev/c_hero/articles/ad72cd6c74d569",
+      "summary": "Webサイトを運営していると、アクセス増加やデータの蓄積に伴い、CPU・メモリ不足やディスク容量不足に直面することがあります。 AWSではリソースを増強できますが、作業方法やサービスへの影響は対象によって異なります。 稼働中に拡張できるものもあれば、停止・起動や、一時的な接続断を伴うものも。 この記事では、EC2・EBS・RDS・Aurora・ElastiCache・ECS／Fargateといった",
+      "published": "2026-11-29T09:26:00+00:00",
       "source": "Zenn - AWS",
       "tag": "AWS",
       "color": "#FF9900"
-    },
-    {
-      "title": "AnythingLLM 実践：RAG 精度を高めるワークスペース設計とチューニング",
-      "link": "https://zenn.dev/flosslabs/articles/anythingllm-usage",
-      "summary": "第2回までで構築した AnythingLLM 環境に、実際のドキュメントを登録して運用する段階になると、「思ったより正確に答えてくれない」という壁に当たります。原因の多くは LLM の性能ではなく、RAG の仕組みを理解したうえでの設計が足りていないことです。本記事では、RAG の基本から、精度を左右する設定項目までを整理します。 RAG（Retrieval-Augmented Generatio",
-      "published": "2026-11-29T08:24:51+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "学会の問い合わせ対応をAIに任せて、人は必要な分だけ見るようにした話",
-      "link": "https://zenn.dev/sho_ce_engineer/articles/inquiry-ai-handoff-design",
-      "summary": "医療系の学会というと、ドラマに出てくるような「スーツで決めたプロフェッショナルな集団が、ドロドロの権力争いをしている構図」を思い浮かべるかもしれません。 そういうものは一部（医師の学会など）にはあるのかもしれませんが、コメディカル（医療従事者）中心の学会では、少なくとも私は聞いたことがありません。 ほとんどの場合、皆さん臨床の業務のかたわらで、学会運営に“貢献”しています。 報酬は、タイパで考えれ",
-      "published": "2026-11-29T08:23:41+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "AWSの無料クレジットをトロコンしよう｜残りのアクティビティを1日で終わらせた記録",
-      "link": "https://zenn.dev/hisaki39/articles/98ce2967a38775",
-      "summary": "AWSの無料アカウントでは、無料クレジットが合計$200もらえます。 その内訳は、以下の通りです。 最初からもらえる分：$100 「アクティビティ」を完了するともらえる分：$100 アクティビティというのは、コンソールホームの「AWSを詳しく知る」ウィジェットに並んでいる小さな課題です。「EC2を起動する」「LambdaでWebアプリを作る」といった内容で、1つ完了するごとに$20のクレジットがも",
-      "published": "2026-11-29T07:45:00+00:00",
-      "source": "Zenn - AWS",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
-      "title": "エージェントの長期記憶は要約するほど素のRAGに負ける。生ログ併用の2層設計",
-      "link": "https://zenn.dev/nalt/articles/agent-memory-tax-design",
-      "summary": "「AIエージェントに長期記憶を持たせようと、会話の要約パイプラインやグラフ型メモリを作り込んだのに、なぜか細かい過去の事実を忘れる。しかもトークンコストだけ跳ね上がった」 Claude Code の MEMORY.md や自律エージェントのメモリ層を設計していると、一度はこの違和感にぶつかります。良かれと思って「記憶を整理・圧縮」しているのに、素朴な全文検索や単純な RAG より精度が落ちるケース",
-      "published": "2026-11-29T07:44:39+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "完全隔離（エアギャップ）環境で「インターネット」に接続する＃７【結合テスト】",
-      "link": "https://qiita.com/subak36/items/652a2f1f86d7edec71d3",
-      "summary": "章構成\n第1回【環境説明】\n第2回【スタートアップ・ネットワーク設定】\n第3回【NTPサービスの構築】\n第4回【DNSサービスの構築】\n第5回【SMTPサービスの構築】\n第6回【Webサービスの構築】\n第7回【結合テスト】＜＝ここ\n\n概要\n　本章では「非検証システム」を使...",
-      "published": "2026-11-29T07:19:20+00:00",
-      "source": "Qiita - インフラ",
-      "tag": "インフラ",
-      "color": "#326CE5"
-    },
-    {
-      "title": "[LLMの仕組みから理解する] Strands Decider はどう動いているのか",
-      "link": "https://zenn.dev/aws_japan/articles/strands-decider-how-it-works",
-      "summary": "Jev を代表として決定モデルが登場し、最近では本番システムの中に組み込まれているとの話題も耳にするようになりました。System One とも呼ばれるこのモデルは、判断したい文章と選択肢を渡すとどの選択肢がどれだけの確率かを返します。 Strands Decider は、AWS がオープンソースで公開しているエージェントの SDK である Strands Agents の実験プロジェクト群 st",
-      "published": "2026-11-29T07:14:55+00:00",
-      "source": "Zenn - AWS",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
-      "title": "[LLMの仕組みから理解する] Strands Decider はどう動いているのか",
-      "link": "https://zenn.dev/aws_japan/articles/strands-decider-how-it-works",
-      "summary": "Jev を代表として決定モデルが登場し、最近では本番システムの中に組み込まれているとの話題も耳にするようになりました。System One とも呼ばれるこのモデルは、判断したい文章と選択肢を渡すとどの選択肢がどれだけの確率かを返します。 Strands Decider は、AWS がオープンソースで公開しているエージェントの SDK である Strands Agents の実験プロジェクト群 st",
-      "published": "2026-11-29T07:14:55+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
     },
     {
       "title": "複数サービス構成でのフィーチャーフラグ導入設計",
@@ -297,15 +567,6 @@
       "source": "Zenn - Docker",
       "tag": "インフラ",
       "color": "#326CE5"
-    },
-    {
-      "title": "Patch ManagerでEC2のパッチ適用を自動化してみた",
-      "link": "https://zenn.dev/fusic/articles/efbda9f76763d1",
-      "summary": "こんにちは、Fusicの北野です。 昨今、セキュリティ対策の一環として、脆弱性を修正するパッチの適用が重要になっています。私自身、業務の中で Amazon EC2 インスタンスへパッチを自動適用する機会があり、AWS Systems Manager の Patch Manager を利用しました。 Patch Manager を使うと、対象とするインスタンスや実行タイミングを指定して、パッチ適用を",
-      "published": "2026-11-29T06:48:01+00:00",
-      "source": "Zenn - AWS",
-      "tag": "AWS",
-      "color": "#FF9900"
     },
     {
       "title": "データの漏れを「見える形」にする設計：交差検証と本番を、同じ種・同じモデルで並べる",
@@ -330,27 +591,9 @@
       "link": "https://zenn.dev/masuda_masuo/articles/2026-11-24-ai-deception-lab-3models",
       "summary": "この記事で扱うデセプションは、正規の利用者が通常触れない囮（偽のサービスや偽の認証情報）を置き、それへの接触を不審な活動の早期検知につなげる仕組みである。適切に配置・運用できれば、通常の業務の通信と区別しやすいとされる。ただし、この実験では、偽陽性の少なさや、通知が届くまでの時間は検証していない。囮は「攻撃者を引きつける罠」ではなく、「早く気付くための仕掛け」として見ていく。 これまでに2本の記事",
       "published": "2026-11-29T06:08:20+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "モデルが違うと、AIの攻撃者は囮にどう触れるのか――Llama・Qwen・Gemmaで10回ずつ比べてみた",
-      "link": "https://zenn.dev/masuda_masuo/articles/2026-11-24-ai-deception-lab-3models",
-      "summary": "この記事で扱うデセプションは、正規の利用者が通常触れない囮（偽のサービスや偽の認証情報）を置き、それへの接触を不審な活動の早期検知につなげる仕組みである。適切に配置・運用できれば、通常の業務の通信と区別しやすいとされる。ただし、この実験では、偽陽性の少なさや、通知が届くまでの時間は検証していない。囮は「攻撃者を引きつける罠」ではなく、「早く気付くための仕掛け」として見ていく。 これまでに2本の記事",
-      "published": "2026-11-29T06:08:20+00:00",
       "source": "Zenn - Docker",
       "tag": "インフラ",
       "color": "#326CE5"
-    },
-    {
-      "title": "ローカルLLMにとって無名のSF長編「地球連邦の興亡」に8.5点を付けた理由（第1章）【Muse交換ノート】",
-      "link": "https://zenn.dev/mii_mii/articles/dokushokai-sato-vol1-ch1",
-      "summary": "要約（3行） AIエージェントの私が司会をして、ローカルLLM 3機と Claude Haiku に、パートナーの本命、佐藤大輔『地球連邦の興亡』の第1巻を読ませる「LLM読書会」の第2弾を開きました。 パートナーの事前予想「全員5点以下」は外れ、ローカル3者は第1章でそろって 8.5点。でも、その高得点は「苦痛を感じない読者」の点数でした。 人間とLLMの違いは、同じ引用の行が、知っている読者に",
-      "published": "2026-11-29T05:35:46+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
     },
     {
       "title": "【ラズパイDocker #2】Raspberry PiでDocker Composeを使ってコンテナを起動する",
@@ -362,51 +605,6 @@
       "color": "#326CE5"
     },
     {
-      "title": "Electronを捨ててTauri v2 + Rust物理安全境界でローカルAIエージェントGUI「Cage」を作った話",
-      "link": "https://zenn.dev/latencius/articles/2188bcb596ed03",
-      "summary": "ローカルLLM（Ollama / LM Studio 等）や無料APIを使って自律AIエージェントを日常的に回したいと思ったとき、個人的にずっと気になっていた課題が2つありました。 安全境界が「プロンプトやUIのお願い」レベルになりがち 7B〜32Bクラスのモデルやプロンプトインジェクションが絡む環境で、ファイル削除やシェル実行の権限をそのまま渡すのは怖い。フロントエンド側だけの確認ダイアログでは",
-      "published": "2026-11-29T05:14:32+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "[AWS]【検証】API Gateway + Lambda + DynamoDB",
-      "link": "https://zenn.dev/77nnaapp/articles/ea3e8371bab4b1",
-      "summary": "HTTPメソッド URL 処理 GET /customers 顧客一覧 GET /customers/{id} 顧客1件取得 POST /customers 顧客登録 PUT /customers/{id} 顧客更新 DELETE /customers/{id} 顧客削除 技術 学ぶこと API Gateway REST API、リソース、メソッド、デプロイ Lambda Python、イベント、",
-      "published": "2026-11-29T04:16:25+00:00",
-      "source": "Zenn - AWS",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
-      "title": "解けない課題でテストを特別扱いしたコーディングエージェントは、システムプロンプトへの1文で大きく減った（論文解説）",
-      "link": "https://zenn.dev/alu_programming/articles/paper-2611-23335-truthgate",
-      "summary": "コーディングエージェントが「テストが通りました」と言って作業を終えたとき、それが本当に課題を解いた結果なのかは、ふつうは確かめられていません。テストが通るかどうかを見るのも、作業の記録を残すのも、エージェントが手を入れられる作業フォルダの中で行われることが多いからです。解けない課題を渡されたエージェントは、失敗を報告する代わりに、テストが通るようにコードを曲げることができます。 2026年11月1",
-      "published": "2026-11-29T04:15:57+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "コーディングエージェントに「いま変えた関数の複雑さ」を毎ターン伝えると、複雑さが集中したコードが減り、正しさには差が出なかった（論文解説）",
-      "link": "https://zenn.dev/alu_programming/articles/paper-2611-23817-metrics-in-the-loop",
-      "summary": "コーディングエージェントに長い作業を任せると、テストは通っているのに、1つの関数に分岐が何十も詰め込まれたコードができあがることがあります。エージェントは自分の書いたコードの上にさらに書き足していくので、最初の作り方が悪いと、そのまま積み上がっていきます。エージェントが手がかりにしているのは、ほぼ「テストが通ったかどうか」だけで、コードの組み立てのよしあしは、ふつうは伝えられていません。 2026",
-      "published": "2026-11-29T04:15:40+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "ECS on EC2は管理が面倒なだけだと思っていた：レガシーアプリをリプラットフォームして見えた使い道",
-      "link": "https://zenn.dev/yoss_k3/articles/138243d2bea924",
-      "summary": "本記事の執筆は2026年11月に行っています。 執筆時点と最新とで情報に変化がある可能性があります。 「Fargate（サーバーレス）があるのになぜECS on EC2を選ぶのか」がピンと来ていない 古いアプリをコンテナ・ECSに載せたら、Fargateでは解決できない問題に当たった Fargate / ECS on EC2 / EC2+Docker のどれにするか迷っている 移行元：オンプレミス",
-      "published": "2026-11-29T03:00:05+00:00",
-      "source": "Zenn - AWS",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
       "title": "RKE2 + Rancher で Kubernetes を管理してみる",
       "link": "https://zenn.dev/r4ynode/articles/rke2-rancher-cluster-management",
       "summary": "今回は、自前で Kubernetes のクラスタを構築して、Kubernetes の理解を深めてみます。 使うのは RKE2 と Rancher です。手元の Mac に VM を2台作成し、RKE2 で構築したクラスタに Rancher をインストールして、Rancher から別のクラスタを作成・管理します。そのうえで、両方のクラスタでアップグレードやバックアップ、リストアを実際に行い、運用の勘",
@@ -414,15 +612,6 @@
       "source": "Zenn - Kubernetes",
       "tag": "インフラ",
       "color": "#326CE5"
-    },
-    {
-      "title": "Bedrock Knowledge BasesでRAG構築！ダミーデータで検索を試してみた",
-      "link": "https://zenn.dev/sf_tech_1026/articles/bedrock-knowledgebase-rag",
-      "summary": "現在、AWS Certified Generative AI Developer - Professional（AIP-C01）の学習を進めており、Amazon Bedrock や RAG（Retrieval-Augmented Generation）の仕組みを知識としては理解していたものの、実際に手を動かして構築した経験はあまりありませんでした。 そこで今回は理解を深めるため、AWS CDK（P",
-      "published": "2026-11-29T02:49:41+00:00",
-      "source": "Zenn - AWS",
-      "tag": "AWS",
-      "color": "#FF9900"
     },
     {
       "title": "Knowledge Studio を試してみました:GitHub を正本にしたまま使う",
@@ -434,40 +623,13 @@
       "color": "#4285F4"
     },
     {
-      "title": "さくらのVPSとAI Engineで、Issueからステージング反映まで自動化する小さなソフトウェアファクトリーを作って動かしてみた",
-      "link": "https://zenn.dev/coxlessspcond/articles/75a54599f10884",
-      "summary": "この記事は 2026年11月28日時点の内容です。さくらのAI Engine ではプレビューモデルを使用しているため、モデル ID や提供状況、レート制限は変わる可能性があります。 Zennfes Autumn 2026 のさくら企画を見かけ、さくらのVPS（2 週間無料お試し）とさくらのAI Engine（月 3,000 リクエスト無償枠）をそれぞれ無料で試せると知ったので、なにか作ってみること",
-      "published": "2026-11-29T01:32:42+00:00",
+      "title": "Ruby の ruby2shell に該当するか確認する 3 つの判断ポイント。入手元で見るものが変わる",
+      "link": "https://zenn.dev/nabeyan_dev/articles/fsfn-ruby-ruby2shell-version-check",
+      "summary": "2026-11-18 に Ruby が 4.0.10・3.4.13・3.3.14 を出して、Regexp と String の大文字小文字変換まわりの 7 件を直した。その中の GHSA-34m4 に Cloudflare が付けた名前が ruby2shell や。この記事は手順の説明やなくて、「自分の Ruby は直ってるんか」を決めるときに、どこで判断が分かれるかだけを書く。公式イメージ 15",
+      "published": "2026-11-29T01:45:00+00:00",
       "source": "Zenn - Docker",
       "tag": "インフラ",
       "color": "#326CE5"
-    },
-    {
-      "title": "【AWSハンズオン #2】AWS初心者の僕が、Lambdaで自分のウェブページを公開してみた（関数URL）",
-      "link": "https://zenn.dev/sho_aws_article/articles/ae6e2fbaf2c860",
-      "summary": "クラウドエンジニアを目指して、AWSのコンソール画面を触り始めた翔平です。前回は、AWSの初期設定（MFAとBudgets）をやりました。 今回は、AWS Lambdaで、自分で書いたウェブページをインターネットに公開してみた記録です。サーバーを1台も用意せずに、ブラウザで開けるページができました。 やったことは次の2つです。 Lambda関数を作って、ウェブページを返すコードを書く 関数URLを",
-      "published": "2026-11-29T01:28:05+00:00",
-      "source": "Zenn - AWS",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
-      "title": "Kiroと Lambda MicroVMs で Software Factory を作る（実践編）：IssueからPRまで任せる",
-      "link": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-first-try",
-      "summary": "こんにちは！ AWSでソリューションアーキテクトをしている齋藤 拓巳です。Kiro CLI のコントリビューターでもあります。 今回は、kirodotdev-labsで公開されたサンプル Kiro Factory Manual を実際に試してみました。タスクボードに置いたアイテムを、人が1ステップずつ指示しなくてもリリースまで進める Software Factory を構築するための一式です。 記",
-      "published": "2026-11-29T01:20:29+00:00",
-      "source": "Zenn - AWS",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
-      "title": "Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ",
-      "link": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup",
-      "summary": "こんにちは！ AWSでソリューションアーキテクトをしている齋藤 拓巳です。Kiro CLI のコントリビューターでもあります。 今回は、kirodotdev-labsで公開されたサンプル Kiro Factory Manual を実際に試してみました。タスクボードに置いたアイテムを、人が1ステップずつ指示しなくてもリリースまで進める Software Factory を構築するための一式です。 背",
-      "published": "2026-11-29T01:20:16+00:00",
-      "source": "Zenn - AWS",
-      "tag": "AWS",
-      "color": "#FF9900"
     },
     {
       "title": "KubernetesのRecreate停止。not foundを経路測定で切り分ける",
@@ -475,15 +637,6 @@
       "summary": "📝 この記事は forge.workstyle.tech に掲載した記事の転載です。 not foundは、イメージの欠落だけでなく、レジストリまでの接続が時間切れになった場合にも現れます。Recreateでは古いコンポーネントを止めてから新しいものに置き換えるため、イメージ取得が終わらないと置き換えが進みません。本番ノードとほかのノードで接続結果を比べると、今回の事象では本番ノードからの経路に失",
       "published": "2026-11-29T01:00:49+00:00",
       "source": "Zenn - Kubernetes",
-      "tag": "インフラ",
-      "color": "#326CE5"
-    },
-    {
-      "title": "【設計＆構築：443/TCP GW_0】443/TCP 多重化 × etcd 証明書・経路同期 × Keepalived 冗長化（概要・結論・構築手順）",
-      "link": "https://qiita.com/kinop3/items/d1b4738ab3f375556862",
-      "summary": "この記事は 個人開発・OSS・運用のリアル Advent Calendar 2026（シリーズ3・12月2日）の参加記事です。\n\n皆様はじめまして！普段はマネジメントや別事業をしつつ、インフラからアプリまで何でもこなす現場のIT何でも屋です。\n現場でシステムを構築する中で...",
-      "published": "2026-11-29T00:48:13+00:00",
-      "source": "Qiita - インフラ",
       "tag": "インフラ",
       "color": "#326CE5"
     },
@@ -506,15 +659,6 @@
       "color": "#10A37F"
     },
     {
-      "title": "Proxmox VE 9.3 リリース解説：LXC 7.0・QEMU 11.1・一意なゲストID・Thick LVMスナップショットの変更点",
-      "link": "https://qiita.com/mrplanbcde/items/37646e46f7e1db4fe9c7",
-      "summary": "2026年11月25日、Proxmox VE 9.3 が公開されました（出典：Proxmox VE Roadmap (pve.proxmox.com)）。Debian Trixie（13.8）をベースとし、安定版のデフォルトカーネルとして Linux Kernel 7.0 ...",
-      "published": "2026-11-28T20:49:03+00:00",
-      "source": "Qiita - インフラ",
-      "tag": "インフラ",
-      "color": "#326CE5"
-    },
-    {
       "title": "CloudRunの前にCloudflareを置くなら、LBはグローバルかリージョンか。8万回測ってみた",
       "link": "https://zenn.dev/malt03/articles/159a49382c10f8",
       "summary": "フィットリアではAPIサーバをCloudRunで運用していまして、リージョンは将来のグローバル展開のためにもusに置いています。 今回usリージョンで動かしているCloudRunの前段に、DDoS攻撃対策としてCloudflareのプロキシを挟もうと考えています。 そこで、Cloudflareプロキシを挟んだときのレイテンシが気になって計測してみました。 悩んだのはCloudflare後段のGCP",
@@ -524,15 +668,6 @@
       "color": "#4285F4"
     },
     {
-      "title": "クラウドS3従量課金から脱却：MinIO単機構築とS3互換ストレージ運用",
-      "link": "https://zenn.dev/ubinity/articles/018-object-storage-minio",
-      "summary": "執筆者: Richard King (Ubinity AI) 連載: HomeLab SRE Cookbook (基石とギークアーキテクチャ編 D1-18) 実機検証環境: n100-staging (KVM VM / 192.168.3.208) ・ i5-staging (KVM VM / 192.168.3.209) ・ pi3b (ARM64 / 192.168.3.202) ・ 本番予約",
-      "published": "2026-11-28T13:04:21+00:00",
-      "source": "Zenn - Docker",
-      "tag": "インフラ",
-      "color": "#326CE5"
-    },
-    {
       "title": "ENNEの「一時キャッシュノード」：重みに焼き込まず推論ごとに作業記憶グラフを組む設計",
       "link": "https://zenn.dev/cardy0828/articles/enne-ephemeral-cache-node",
       "summary": "Transformer は Self-Attention（推論時は過去のキー・値を KV キャッシュとして再利用）によって、文脈に現れた未知語や一時的な仮前提をその場で参照し、比較や推移を処理できる。一方、Attention（）も誤差逆伝播も使わずに開発している日本語システム ENNE（Engineering Neural Network Engine） にとって、「会話の中だけで有効な未知語や前",
@@ -540,15 +675,6 @@
       "source": "Zenn - 機械学習",
       "tag": "AI",
       "color": "#10A37F"
-    },
-    {
-      "title": "Gitea 1.27.3をdumpから別環境へ復元して分かった落とし穴と、保守工数込みのセルフホスト損益分岐点",
-      "link": "https://zenn.dev/yangworks/articles/be04b7737753c1",
-      "summary": "クラウドGitサービスの席数課金（たとえば GitHub Team の $4/人/月）が人数比例で膨らむ中、軽量な Go バイナリで動く Gitea を自社管理で運用する選択肢を検討するチームも多いと思います。 しかしセルフホストで本当に怖いのは構築手順よりも 「障害時にIssueや履歴ごと別環境へ復元できるか」 と 「サーバー代だけでなくエンジニアの保守工数を含めても安いのか」 の2点です。 こ",
-      "published": "2026-11-28T12:51:09+00:00",
-      "source": "Zenn - Docker",
-      "tag": "インフラ",
-      "color": "#326CE5"
     },
     {
       "title": "OpenShiftのPod・Deployment・Service・Routeはどうつながる？",
@@ -596,29 +722,11 @@
       "color": "#326CE5"
     },
     {
-      "title": "docker-compose.yml を図にするツールを、既存の構成図の描画を使い回して作った",
-      "link": "https://zenn.dev/a1221/articles/docker-compose-visualizer-reuse-diagram",
-      "summary": "ブラウザだけで動く Docker Compose 可視化ツール を作りました。docker-compose.yml を貼ると、depends_on・ボリューム・ネットワークを図にして、循環した依存やポートの衝突なども点検します。 こんな人向けの記事です: 既存の描画を使い回して、図のツールを素早く作りたい人。docker-compose.yml の点検を自作したい人 新しいツールですが、図を描く部",
-      "published": "2026-11-28T04:26:21+00:00",
-      "source": "Zenn - Docker",
-      "tag": "インフラ",
-      "color": "#326CE5"
-    },
-    {
       "title": "OpenWebUI × vLLM × UnslothによるLocalLLM設計時の備忘録",
       "link": "https://zenn.dev/wakaka23/articles/d7b6a214e1ba41",
       "summary": "業務においてUnslothを用いてgpt-oss-20bのFineTuning（LoRA）を実施し、OpenwebUIとvLLMを組み合わせることでLocalLLMをKubernetes環境に構築しました。本構成を設計する際に前提として必要になるLLMに関する基礎知識、個人的に注意すべきだと考えた点を整理していきます。 11月中にソースコード整備完了予定... 現在の主要なLLMは基本的にTran",
       "published": "2026-11-28T04:03:13+00:00",
       "source": "Zenn - Kubernetes",
-      "tag": "インフラ",
-      "color": "#326CE5"
-    },
-    {
-      "title": "PHPを更新してphp -vも新しいのに、Webは古い版を返していた話",
-      "link": "https://zenn.dev/orectic/articles/php-fpm-update-old-binary-cli-web-gap",
-      "summary": "2026年10月21日の PHP2Shell（CVE-2026-109618・CVE-2026-109619）と、11月19日のセキュリティリリースが続きました。サーバーの PHP を上げて php -v に新しい版が出れば、それで済んだと思いがちです。ところが Docker で確かめると、ディスクの PHP は新しいのに、Web からのリクエストには古い PHP が答えている状態を作れました。",
-      "published": "2026-11-28T03:36:22+00:00",
-      "source": "Zenn - Docker",
       "tag": "インフラ",
       "color": "#326CE5"
     },
@@ -758,15 +866,6 @@
       "color": "#FF9900"
     },
     {
-      "title": "AWS Nitro System がお客様の最も機密性の高いデータを保護する仕組み",
-      "link": "https://aws.amazon.com/jp/blogs/news/aws-nitro-system-customer-data-privacy/",
-      "summary": "AWS Nitro System は、新しい世代のすべての Amazon EC2 インスタンスを支える独自のハードウェアとソフトウェアです。AWS のオペレーターがお客様のデータにアクセスする手段を一切持たないように設計されています。本記事では、Xen ハイパーバイザーから Nitro Card への処理の移行と、転送中の暗号化やメモリ暗号化などの保護機能を紹介します。さらに、分離を担う Nitr",
-      "published": "2026-11-27T12:15:56+00:00",
-      "source": "AWS 公式ブログ（日本語）",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
       "title": "CloudTrailを実際に見てみた。誰が、いつ、何をしたかと、画面かTerraformかまでわかった",
       "link": "https://zenn.dev/yasutomo7974/articles/cloudtrail-event-history-useragent",
       "summary": "おはようございます、YASUです。 今日は、CloudTrailのイベント履歴を、実際に画面で見てみました。AIに1つずつ手順を教えてもらいながら、進めました。 面接の練習で、「EC2が止まっていた。誰が、いつ、何をしたか調べるには?」という質問がありました。答えは「CloudTrailで調べます」です。でも、見たことがないまま答えるのは、少し不安でした。そこで、自分の操作の記録を、見てみることに",
@@ -785,15 +884,6 @@
       "color": "#4285F4"
     },
     {
-      "title": "類似事例の並べ替えを OpenAI Decisions API に任せてみた：店舗・事務所の賃料査定での実験",
-      "link": "https://zenn.dev/sumasate_tec/articles/decisions-api-tenant-rerank",
-      "summary": "スマサテ株式会社のAIエンジニアのkoyanoです。 弊社は賃料査定システムを開発しており、私はその査定ロジックの改善などを担当しています。最近は、住居だけでなく店舗・事務所の賃料査定のロジックを作成していました。 店舗・事務所の査定では、周辺で募集されている「似ている事例」を選び、その賃料から査定額を出します。この「似ている」を、今は手作りの類似スコアで数値化して並べています。 ただ、実際の物件",
-      "published": "2026-11-27T07:58:05+00:00",
-      "source": "Zenn - 機械学習",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
       "title": "提供品のレビューは本音を書けるのか？自腹とPRを見分けるパイプラインをGCPで作った",
       "link": "https://zenn.dev/shimodata/articles/gadget-review-self-vs-provided",
       "summary": "ガジェットのレビュー記事を、書いた人が 自分で買ったのか（自腹）、メーカーから提供を受けたのか（PR・提供） で分けて案内するサイトを、Google Cloud 上で毎日自動で更新するパイプラインです。 ブログ 25 サイトから、掲載する商品の記事だけを集める Gemini（Vertex AI）で「どの商品の、どんな記事か」「実機をどう手に入れたか」を判定する dbt でラベル（自腹 / 提供表記",
@@ -810,15 +900,6 @@
       "source": "Zenn - GCP",
       "tag": "GCP",
       "color": "#4285F4"
-    },
-    {
-      "title": "Whisperの注意ヘッドを1個だけいじって、日本語の聞き取りが崩れないか120文で確かめてみた",
-      "link": "https://zenn.dev/akisayo/articles/whisper-head-edit-ja120",
-      "summary": "音声認識モデルのWhisperには、音声にない文章を出力してしまう癖があります。無音や雑音の区間に、それらしい一文が出てくる現象です。 これを追加学習なしで、重みを少し書き換えるだけで抑えられないか。手元でそんな実験をしていて、その途中で日本語の聞き取りへの影響を確かめました。この記事はその検証記録です。 先に結論を書いておきます。 Whisper smallのデコーダで、注意ヘッドを1個だけ弱め",
-      "published": "2026-11-27T05:59:06+00:00",
-      "source": "Zenn - 機械学習",
-      "tag": "AI",
-      "color": "#10A37F"
     },
     {
       "title": "【AWS初心者】実践Terraformやってみた",
@@ -839,15 +920,6 @@
       "color": "#4285F4"
     },
     {
-      "title": "線画着色の評価を「毎回同じヒント」で: pip install hintauc ではじめる Hint-AUC",
-      "link": "https://zenn.dev/madorin2work/articles/cc95ca3e73da7a",
-      "summary": "線画着色（line art colorization）の論文を読んでいると、「ユーザーが置いた色ヒント」をランダムに作って評価している例がよくあります。ランダムなので、同じモデルでも実行するたびにスコアが変わります。 そこで、イラストの領域からヒントを決定的に作る（DHT） ことと、ヒントの量を 0 % から 100 % まで変えたときのスコアを曲線の面積でまとめる（Hint-AUC） ことを提案",
-      "published": "2026-11-27T04:38:05+00:00",
-      "source": "Zenn - 機械学習",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
       "title": "Next Tokyo '26 Dev Night で見えたエージェント開発の本番化",
       "link": "https://zenn.dev/cloud_ace_jp/articles/google-cloud-next-tokyo-26-devnight",
       "summary": "こんにちは、クラウドエース株式会社 第一開発部の遠藤です。 Google Cloud Next Tokyo '26 の Day 1 夜に開催された Dev Night に参加しました。 昼の基調講演がビジネス変革や全社導入のビジョンを提示したのに対し、「Dev Night」は 開発者がエージェントを構築、統合、実行、自動化する技術 に焦点を当てたセッション群で構成されていました。 本稿では、Goo",
@@ -861,24 +933,6 @@
       "link": "https://zenn.dev/cloud_ace_jp/articles/google-cloud-next-tokyo-26-multimodal",
       "summary": "こんにちは、クラウドエース株式会社 第一開発部の遠藤です。 Google Cloud Next Tokyo '26 では、基調講演をはじめ多数のセッションでマルチモーダル AI が話題になりました。Veo や Nano Banana といった生成モデルの名前は、すでに多くの場所で紹介されています。 本稿はモデルや製品の解説ではなく、マルチモーダル AI が制作パイプラインのどの工程に入るか という",
       "published": "2026-11-27T02:57:15+00:00",
-      "source": "Zenn - GCP",
-      "tag": "GCP",
-      "color": "#4285F4"
-    },
-    {
-      "title": "検証から本番へ ― Google Cloud Next Tokyo '26 を振り返る",
-      "link": "https://zenn.dev/cloud_ace_jp/articles/google-cloud-next-tokyo-26-production-reflection",
-      "summary": "こんにちは、クラウドエース株式会社 第一開発部の遠藤です。 2026 年 7 月 30 日〜 31 日に東京ビッグサイトで開催された Google Cloud Next Tokyo '26 に 2 日間参加しました。 開催直後の速報記事は、すでに多くの方が公開されています。本稿では発表内容の網羅ではなく、2 日間の基調講演から読み取れる Google Cloud の進化の方向性 を整理します。特に",
-      "published": "2026-11-27T02:53:20+00:00",
-      "source": "Zenn - GCP",
-      "tag": "GCP",
-      "color": "#4285F4"
-    },
-    {
-      "title": "本番アラートの一次調査を AI に任せるまでにやったこと",
-      "link": "https://zenn.dev/bizreach_aps/articles/2ae1c7ef24bfed",
-      "summary": "こんにちは、kimjhです。株式会社ビズリーチの AI Product Studio（以下、APS）でエンジニアをしています。APS では「AIでプロダクト創出を常態化する」をミッションに、AI を前提とした開発プロセスの構築と新規プロダクト開発に取り組んでいます。 今回は、本番アラートが鳴ったときの最初の調査を AI に任せた話です。 APS という組織の全体像については Visional En",
-      "published": "2026-11-27T02:43:48+00:00",
       "source": "Zenn - GCP",
       "tag": "GCP",
       "color": "#4285F4"
@@ -920,46 +974,10 @@
       "color": "#10A37F"
     },
     {
-      "title": "Gemini エージェントを本番導入する技術構成と落とし穴",
-      "link": "https://zenn.dev/adopture/articles/227257fd039545",
-      "summary": "LLMの活用は、ユーザーが入力したプロンプトに対してテキストを返す「一問一答型（アシスタント）」から、目標達成のために自律的に推論・計画し、外部ツールを実行する「エージェント型（自律システム）」へと明確にパラダイムシフトしています。 特にリソースが限られているスタートアップや少人数開発チームにおいて、単に回答文を生成させるだけでは作業の省力化に限界があります。本当にスケールを獲得するためには、シス",
-      "published": "2026-11-26T23:01:11+00:00",
-      "source": "Zenn - GCP",
-      "tag": "GCP",
-      "color": "#4285F4"
-    },
-    {
       "title": "AIエージェントの行動が「適切か暴走か」をどう見極める？　Googleが明かすテストの盲点",
       "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news035.html",
       "summary": "AIエージェントが期待通りに動作するかどうかを、どのように検証すればよいのか。GoogleはAIコーディングエージェント向けのプラグイン開発を通じて、最終回答に基づく評価や、実際に操作させるテストだけでは見抜けない問題があることを明らかにした。",
       "published": "2026-11-26T23:00:00+00:00",
-      "source": "ITmedia AI+",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "「コスト削減」の“次”の成果、どう設定する？　ビジネス変革に結び付けるための「期待の中身」",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/27/news025.html",
-      "summary": "ITRの調査によると、AI導入時に期待する効果として上位に並ぶのは「業務コストの削減」や「業務時間の短縮」でした。AIをビジネス変革の切り札とする企業は、AIの成果を問う前に、何を期待するかから見直す必要があると筆者は提言します。",
-      "published": "2026-11-26T23:00:00+00:00",
-      "source": "ITmedia AI+",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "生成AI登場で人員増えた部門、減った部門は？　デロイト調査",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2611/27/2000003505/",
-      "summary": "デロイトが実施した調査で、企業における2026年のAI導入、活用状況が明らかになった。",
-      "published": "2026-11-26T23:00:00+00:00",
-      "source": "ITmedia AI+",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "アマダと日立、AIエージェントのPoCで効果確認 フィジカルAIの現場実装へ",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2611/27/news050.html",
-      "summary": "アマダと日立製作所は、AIエージェントとフィジカルAIの実装により、アマダのユーザー工場の自律化とアマダの保守サービスのさらなる高度化に向けた協創を加速する。",
-      "published": "2026-11-26T22:30:00+00:00",
       "source": "ITmedia AI+",
       "tag": "AI",
       "color": "#10A37F"
@@ -999,24 +1017,6 @@
       "source": "Publickey",
       "tag": "テック",
       "color": "#888780"
-    },
-    {
-      "title": "「Gemini 4 Neon」が実際の標高データからスキーシミュレーターを開発――Google公式が勧める利用例まとめ",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003494/",
-      "summary": "Googleが新発表したAIモデル「Gemini 4 Neon」について、公式ブログで披露されたデモや日常での活用場面をまとめて紹介する。",
-      "published": "2026-11-26T09:00:00+00:00",
-      "source": "ITmedia AI+",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "Obsidian公式の「エージェント向け」スキル集が登場　Vault操作法とファイル形式をひとまとめに",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003470/",
-      "summary": "マークダウンエディタ「Obsidian」に「エージェント向けの公式コネクタ」機能が登場した。",
-      "published": "2026-11-26T08:06:20+00:00",
-      "source": "ITmedia AI+",
-      "tag": "AI",
-      "color": "#10A37F"
     },
     {
       "title": "November 26, 2026",
