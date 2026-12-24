@@ -1,68 +1,401 @@
 {
-  "updated": "2026-12-23T18:27:14.488624+00:00",
+  "updated": "2026-12-24T01:01:16.199614+00:00",
   "items": [
     {
-      "title": "PyTorchとJava 21常駐サイドカーで異種の麻雀AIを結合し、部分凍結の転移学習で鳴きモデルを足した設計記録（RTX 3060 Ti 1枚）",
-      "link": "https://qiita.com/hajikenine/items/ab64d9d73697d8b78545",
-      "summary": "この記事で扱うこと\n公開されている 2 つの麻雀 AI を 1 つの推論系に結合し、さらに片方を元に「鳴き（副露）専用モデル」を追加学習した記録です。使ったのは自宅の Windows PC 1 台（RTX 3060 Ti、メモリ 32GB）です。\n麻雀の知識がなくても読め...",
-      "published": "2026-12-23T18:11:29+00:00",
+      "title": "手探りしてみる 動画生成とLLM: 27日目 Cosmos で出発点・長さ・解像度を変えると出力がどう変わるのか調べてみた",
+      "link": "https://qiita.com/masahiroteraoka/items/f4a53f30f70686f6fcfd",
+      "summary": "映像から物体の色（basecolor）、面の向き（normal）、奥行き（depth）、金属らしさ（metallic）、表面の粗さ（roughness）の 5 種類のマップを推定する動画拡散モデルに、NVIDIA の Cosmos DiffusionRenderer（Inv...",
+      "published": "2026-12-24T00:59:59+00:00",
       "source": "Qiita - 機械学習",
       "tag": "AI",
       "color": "#10A37F"
     },
     {
-      "title": "CognitoのTokenエンドポイントをAWS WAFで守る - API Gatewayプロキシ経由のリクエストだけを許可する",
-      "link": "https://qiita.com/ajisawa/items/927a262b18f79361f472",
-      "summary": "はじめに\n前回の記事では、閉域網のオンプレミスからAmazon CognitoのM2M認証で保護されたプライベートなAmazon API Gatewayを呼び出すために、API Gatewayに/tokenリソースを構成し、CognitoのTokenエンドポイントへHTT...",
-      "published": "2026-12-23T17:54:22+00:00",
+      "title": "架電音声データを現場改善につなげるまで: 生成 AI モデルを活かすための現実的な落とし所",
+      "link": "https://zenn.dev/digitalgrid/articles/841ac78fb3ab74",
+      "summary": "こんにちは、デジタルグリッド株式会社 ソフトウェアエンジニアの菅沼です。2026 年 8 月に中途入社し、電力プラットフォーム事業部のプロダクト開発や社内向けのデータ基盤開発、データ・AI を活用した社内業務改善を主に担当しています。 本記事では、生成 AI モデルを利用して、社内の架電営業チームの架電音声データを統計的に扱えるラベルに変え、週次の KPI と分析レポートにする仕組みを構築した取り",
+      "published": "2026-12-24T00:50:05+00:00",
+      "source": "Zenn - GCP",
+      "tag": "GCP",
+      "color": "#4285F4"
+    },
+    {
+      "title": "CVE の公開直後に自社に関係しそうな脆弱性を Slack に通知する仕組みを作った",
+      "link": "https://qiita.com/takishun_schoo/items/5a5a0e7348192fbb40f7",
+      "summary": "この記事はSchoo Advent Calendar 2026の24日目の記事です。\n初めまして！株式会社Schoo 新卒1年目の@takishun_schooと申します。\n普段はインフラエンジニアとして勤務しています。\n\nはじめに\n突然ですが、近年脆弱性の報告が多いで...",
+      "published": "2026-12-24T00:41:32+00:00",
       "source": "Qiita - AWS",
       "tag": "AWS",
       "color": "#FF9900"
     },
     {
-      "title": "Red Hatの資格に馴染みがなかったので、いろいろ調べてみた",
-      "link": "https://qiita.com/grhg/items/0d66854e8a5db0e13826",
-      "summary": "はじめに\nLinuxの資格といえばLinuC、KubernetesならCKAやCKADを思い浮かべますが、Red Hatの認定資格にはあまり馴染みがありませんでした。\n今回、Red Hatラーニングのアドベントカレンダーをきっかけに、どんな資格があるのか調べてみることにし...",
-      "published": "2026-12-23T17:39:11+00:00",
-      "source": "Qiita - Kubernetes",
+      "title": "Claude Code開発者「今の私の使い方」12選を紹介　「1年前から大きく変わった」",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
+      "summary": "「Claude Code」の開発を担当するAnthropicのボリス・チェルニー氏が、自身の使い方12個をXで紹介した。",
+      "published": "2026-12-24T00:40:42+00:00",
+      "source": "ITmedia AI+",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "学生時代にうまくいかなかったOpenFOAMに、Claudeと再挑戦した — 窓際のコールドドラフトを計算する",
+      "link": "https://zenn.dev/hitomi_mep/articles/openfoam-cold-draft-claude",
+      "summary": "建築設備の設計をしています。学生時代の研究で、OpenFOAMのsnappyHexMeshを3次元の解析に使えないか取り組んだことがあります。そのときは、うまくいきませんでした。 それから10年ほどたって、今回はClaudeと組んでもう一度OpenFOAMを動かしてみました。題材は、冬に冷たい窓から冷気が下りてくる「コールドドラフト」です。設計の打ち合わせで「窓際は寒い」とはよく言いますが、それを",
+      "published": "2026-12-24T00:33:14+00:00",
+      "source": "Zenn - Docker",
       "tag": "インフラ",
       "color": "#326CE5"
     },
     {
-      "title": "EnvoyFilterってどんなことができるの？",
-      "link": "https://qiita.com/grhg/items/5693b5651bf30284969b",
-      "summary": "はじめに\nIstio で RateLimit やヘッダの書き換えに EnvoyFilter を使っています。ほかにどんな用途があるのか、今後の設定を考えるために代表例を調べました。\n\nEnvoyFilter とは\nEnvoyFilter は、Istiod が生成する En...",
-      "published": "2026-12-23T17:08:22+00:00",
-      "source": "Qiita - Kubernetes",
-      "tag": "インフラ",
-      "color": "#326CE5"
-    },
-    {
-      "title": "【小学5年生でもわかる】知識グラフってなに？",
-      "link": "https://qiita.com/mrmrmr/items/df236d420e5826a9a2ed",
-      "summary": "知識グラフとは、「世界中の情報を、つながりとして整理したもの」という意味です。\n想像してみてください。あなたが友達の関係図を描くとします。Aさんは Bさんと友達、Bさんは Cさんの兄弟...という感じで。\n知識グラフも同じで、世界の情報を「つながり」で表現するんです。例えば...",
-      "published": "2026-12-23T16:50:08+00:00",
+      "title": "え？つよつよGPUをタダで借りれるチャンス？何しよう？そうだ、エロいLLMを作ろう",
+      "link": "https://qiita.com/n2naokun/items/b8ba2285116e798d80f4",
+      "summary": "みんなエロは好きか？私は好きだ！\nというわけで、性癖特化のエロいLLMを作ろうとした話を書いていきます。先に断っておきますが、この記事にR-18な内容そのものは出てきません。具体的な性癖の話もしません。出てくるのは、どんなデータセットを作ったか、学習で詰まった話だけです。\n...",
+      "published": "2026-12-24T00:32:05+00:00",
       "source": "Qiita - 機械学習",
       "tag": "AI",
       "color": "#10A37F"
     },
     {
-      "title": "【観察日記 Day 23】Prometheus・Grafana をつないでみよう",
-      "link": "https://qiita.com/future_kame/items/215c6a2a2c72d11c8ddb",
-      "summary": "はじめに\n昨日は、EXPLAIN で分散実行の形を見ました。今回は監視を試そうと思います。obagent から Prometheus・Grafana につないで、terrarium を観てみます。\n観る対象は MemStore にしました。Day 5 では、メモリにいた ...",
-      "published": "2026-12-23T16:31:54+00:00",
+      "title": "「どこもいない」AI人材、どう確保している？　AIソリューションを外販する矢崎総業に聞く",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
+      "summary": "「AI活用がなぜ成果につながらないのか」という問いに対し、「AI人材の不足」を挙げる企業は多い。では、AI活用を外販事業につなげている企業はAI人材をどのように確保しているのか。矢崎総業の丹下 博氏にその考え方と手法を聞いた。",
+      "published": "2026-12-24T00:30:00+00:00",
+      "source": "ITmedia AI+",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "Direct Connect で接続したオンプレミスのエッジデバイスに、AWS IoT secure tunneling で SSH 接続する",
+      "link": "https://qiita.com/ysk_kdo/items/998ed299f7f95a6a69cf",
+      "summary": "1. 要旨\nオンプレミスのエッジデバイスを AWS Direct Connect（専用線）で AWS に接続している環境で、運用のためにエッジデバイスへ SSH 接続したい場合があります。素直に実現しようとすると、業務通信で使う「オンプレミスから AWS」の方向に加えて、...",
+      "published": "2026-12-24T00:26:37+00:00",
+      "source": "Qiita - AWS",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+      "summary": "Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。インシデント対応チームへの依頼は12月1日以降で3000％増えたという。開発用サイトやエラー情報を足掛かりに侵入する手口を解説したほか、通信の異常をAIで検知して遮断ルールを提案する「Autonomous WAF」も発表した。",
+      "published": "2026-12-24T00:23:21+00:00",
+      "source": "ITmedia AI+",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "ゼロトラスト導入後に「使いにくい」と言われる原因分析と運用改善チェックリスト",
+      "link": "https://qiita.com/blinkgroup_jp/items/c22a87cc2123da2fd5d1",
+      "summary": "読者が抱える課題\nゼロトラストセキュリティモデル（IdP、SSO、MFA、Device Trust、CASB、SASE等）を導入したものの、現場のユーザーや開発エンジニアから以下のような不満が上がり、運用コストが増大するケースがあります。\n\n頻繁な再認証（MFA）によって...",
+      "published": "2026-12-24T00:22:04+00:00",
+      "source": "Qiita - インフラ",
+      "tag": "インフラ",
+      "color": "#326CE5"
+    },
+    {
+      "title": "AWS・Databricks・Google Cloudの業務コンテキスト層を比較した",
+      "link": "https://zenn.dev/ts/articles/business-context-layers-compared",
+      "summary": "AIエージェントを実務へ組み込む際、社内の用語定義・指標計算ルール・業務制約をどう正確に伝えるかが課題になります。この業務知識を構造化して渡す基盤が「業務コンテキスト層」です。 2026年12月、AWS・Databricks・Google Cloudの3社がこの領域で相次いで動きを見せました。名称は異なりますが、担う役割を4層へ分解すると各社の注力領域と空白地帯が見えてきます。 結論：用語辞書・関",
+      "published": "2026-12-24T00:18:14+00:00",
+      "source": "Zenn - GCP",
+      "tag": "GCP",
+      "color": "#4285F4"
+    },
+    {
+      "title": "社内規程の質問に答えさせる前に、関係する条だけをPythonで選んでChatGPT・Claudeに渡す",
+      "link": "https://qiita.com/AiRaku/items/2b0e805df4b2ac2fa9b1",
+      "summary": "社内規程や就業規則をまるごとAIに貼って質問すると、長い文書では関係のない条を根拠に答えたり、読み落としたりすることがあります。質問に関係しそうな条だけを先に選んでから渡すと、AIが見る範囲を絞れます。\nこの記事では、外部ライブラリや形態素解析を使わず、標準ライブラリだけで...",
+      "published": "2026-12-24T00:02:13+00:00",
+      "source": "Qiita - ChatGPT",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "AWS RDS 延長サポート（Extended Support）の想定外課金を全リージョン一括検出する ReadOnly Python / CLI チェック",
+      "link": "https://qiita.com/cerezohack/items/92965abe71af4a9af35e",
+      "summary": "はじめに：起きる症状と30秒でわかる結論\n「EC2 や RDS の構成は何も変えていないのに、ある月から AWS のデータベース請求額が突然跳ね上がった」——その最有力原因のひとつが Amazon RDS 延長サポート（RDS Extended Support） の追加課...",
+      "published": "2026-12-24T00:01:44+00:00",
+      "source": "Qiita - AWS",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "DuckDB Advent Calendar 24日目（最終日）: range と repeat でクリスマスツリーを描く",
+      "link": "https://qiita.com/tauleap-tasz/items/e129629ea9d5df75734e",
+      "summary": "この記事は DuckDB Advent Calendar の最終日、24日目を題材にしています。\nrange で行を作り、repeat と || で文字を並べて クリスマスツリーを描く SQL です。\n\n* と ||| でクリスマスツリーを描く\n-- 10段の `*` の葉...",
+      "published": "2026-12-24T00:00:18+00:00",
+      "source": "Qiita - AWS",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "AGENTS.md 肥大化を防ぐ: Google Antigravity × Google Cloud で組むチーム向け自己改善設計",
+      "link": "https://zenn.dev/google_cloud_jp/articles/antigravity-rsi-3tier-memory-gc",
+      "summary": "この記事は Google Cloud Japan Advent Calendar 2026 の 24 日目の記事です。昨日は Issei Nakamura さんの「Google Cloud の FDE について紹介」でした。 こんにちは、Google Cloud で Forward Deployed AI Engineer をしている Faisal Hadiputra です。 ※ 本記事の内容は個",
+      "published": "2026-12-24T00:00:10+00:00",
+      "source": "Zenn - GCP",
+      "tag": "GCP",
+      "color": "#4285F4"
+    },
+    {
+      "title": "手書き文字を機械学習させてみた",
+      "link": "https://qiita.com/sora5325/items/fb0d3f0221b0cf6dfc82",
+      "summary": "3年のそらです。アドカレ2026二つ目の記事です。\n最近音楽と絵ばっかやっているうえ、薬屋のひとりごと(原作)にハマり時間が溶けていきます。\n無料なのでみんなも読みましょう。🎄\n\n前置き\n私はいつも筆記体しか使いませんが、機械には読み取りづらい文字のようで、既存のOCRでは...",
+      "published": "2026-12-23T23:55:20+00:00",
+      "source": "Qiita - 機械学習",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "Kimi K3.2 Flashは出力単価88%減でも出力3.4倍？実コストと海外の議論を徹底解説",
+      "link": "https://qiita.com/mikaka/items/0069cbbee07e1102548c",
+      "summary": "2026年12月22日、Moonshot AIが同社初の軽量・高速モデル「Kimi K3.2 Flash」を発表しました。100万トークンのコンテキストウィンドウとネイティブ動画入力に対応しつつ、フラッグシップ比で入力単価85%減・出力単価88%減という衝撃的な価格表を提...",
+      "published": "2026-12-23T23:46:33+00:00",
+      "source": "Qiita - 機械学習",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "クリスマス限定マイクラ on K8s【第4回 Flux で構築編】git push だけでマイクラと Kubernetes MCP サーバをデプロイする",
+      "link": "https://qiita.com/shibainu-hanzo/items/b7b3947bdd149d639a63",
+      "summary": "クリスマス限定マイクラ on K8s【第4回 Flux で構築編】git push だけでマイクラと Kubernetes MCP サーバをデプロイする\n\nはじめに\nNTT OSS センタの渡辺（AI・Web 担当）です。\nクリスマスの昼休みに、社内のみんなでマイクラを遊...",
+      "published": "2026-12-23T23:38:22+00:00",
       "source": "Qiita - Kubernetes",
       "tag": "インフラ",
       "color": "#326CE5"
     },
     {
-      "title": "【Claude Code】AI エージェントと同じ台帳を見ながらやりとりしたくてタスク管理ツールを自作した",
-      "link": "https://qiita.com/ryu-ki/items/248d075eb5a06a9a7640",
-      "summary": "はじめに\n自宅のデスクトップ PC で Claude Code を常駐させて（以下、常駐）、Discord から記事や開発の作業を頼んでいます。長い作業は、常駐が作業用のセッションを別に立てて進めています。\n記事やタスクの状態は、Claude が Markdown の台帳...",
-      "published": "2026-12-23T16:20:47+00:00",
-      "source": "Qiita - AWS",
+      "title": "Syslogを受け取った後の「転送」と「通知」を分けて設計する",
+      "link": "https://qiita.com/Ethan99199/items/96de68451ae424c0bd45",
+      "summary": "SyslogWatchでは、受信したメッセージを別のサーバーへ転送でき、ルールや沈黙した機器の通知をWebhookで送信できます。受信したログは実行中のPCにも残るため、転送先を追加しても手元の記録を捨てる構成にはなりません。\n\n設定の順序\n受信したメッセージは画面に表示さ...",
+      "published": "2026-12-23T23:37:08+00:00",
+      "source": "Qiita - インフラ",
+      "tag": "インフラ",
+      "color": "#326CE5"
+    },
+    {
+      "title": "クリスマス限定マイクラ on K8s【第3回 コンテナイメージのビルド編】公式の配布物だけでマイクラサーバーを自前ビルドし、CI でスキャン・署名する",
+      "link": "https://qiita.com/shibainu-hanzo/items/84fa0fa55b9422dbb219",
+      "summary": "クリスマス限定マイクラ on K8s【第3回 コンテナイメージのビルド編】公式の配布物だけでマイクラサーバーを自前ビルドし、CI でスキャン・署名する\n\nはじめに\nNTT OSS センタの渡辺（AI・Web 担当）です。\nクリスマスの昼休みに、社内のみんなでマイクラを遊ぶ...",
+      "published": "2026-12-23T23:35:22+00:00",
+      "source": "Qiita - Kubernetes",
+      "tag": "インフラ",
+      "color": "#326CE5"
+    },
+    {
+      "title": "クリスマス限定マイクラ on K8s【第2回 コンテナイメージの脆弱性チェック編】定番の公開イメージをチェックして、自前ビルドに決めるまで",
+      "link": "https://qiita.com/shibainu-hanzo/items/94abde90a58e8c91d5fa",
+      "summary": "クリスマス限定マイクラ on K8s【第2回 コンテナイメージの脆弱性チェック編】定番の公開イメージをチェックして、自前ビルドに決めるまで\n\nはじめに\nNTT OSS センタの渡辺（AI・Web 担当）です。\nクリスマスの昼休みに、社内のみんなでマイクラを遊ぶ企画の第 2...",
+      "published": "2026-12-23T23:33:11+00:00",
+      "source": "Qiita - Kubernetes",
+      "tag": "インフラ",
+      "color": "#326CE5"
+    },
+    {
+      "title": "クリスマス限定マイクラ on K8s【第1回 イントロ編】Kubernetes 上のマイクラで、Claude にクリスマスツリーを建ててもらう",
+      "link": "https://qiita.com/shibainu-hanzo/items/81e3072f4f2bdbd9f27f",
+      "summary": "クリスマス限定マイクラ on K8s【第1回 イントロ編】Kubernetes 上のマイクラで、Claude にクリスマスツリーを建ててもらう\nNTT OSS センタの渡辺です。普段はAI・Web担当というところで、Claudeの運用業務や、Kubernetes、vLLM...",
+      "published": "2026-12-23T23:28:18+00:00",
+      "source": "Qiita - Kubernetes",
+      "tag": "インフラ",
+      "color": "#326CE5"
+    },
+    {
+      "title": "CloudHSM から AWS KMS へ非対称キーを移行する方法",
+      "link": "https://aws.amazon.com/jp/blogs/news/how-to-migrate-asymmetric-keys-from-cloudhsm-to-aws-kms/",
+      "summary": "2023 年 6 月、AWS は AWS Key Management Service (AWS KMS) に、RSA や楕円曲線暗号 (ECC) のプライベートキーなどの非対称キーマテリアルをインポートする機能を追加しました。本記事では、CloudHSM CLI を使用して、署名用の ECC プライベートキーを AWS CloudHSM から AWS KMS に移行する方法を紹介します。キーマテ",
+      "published": "2026-12-23T23:21:03+00:00",
+      "source": "AWS 公式ブログ（日本語）",
       "tag": "AWS",
       "color": "#FF9900"
+    },
+    {
+      "title": "AI が生成する数学の証明を自動推論で検証してハルシネーションを防止",
+      "link": "https://aws.amazon.com/jp/blogs/news/mathematical-proof-powered-by-ai-and-no-hallucinations/",
+      "summary": "本記事では、AI エージェントが生成した数学の証明を証明支援系 Isabelle で自動検証し、ハルシネーションを防ぐ手法を紹介します。AutoCorrode 検証スイートで公開されている I/Q、I/R、Isabelle Assistant を使うと、AI エージェントを Isabelle に接続し、証明の生成と検証を交互に進められます。Claude が形式化した例として、2 の平方根が無理数で",
+      "published": "2026-12-23T23:02:04+00:00",
+      "source": "AWS 公式ブログ（日本語）",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "フィジカルAIが「どうせPoCだけ」と言われる理由　成否を分けるのはロボットだけではなかった",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
+      "summary": "フィジカルAIを現場に入れようとすると、「どうせPoCだけではないのか」「人件費の方が安いのではないか」といった疑問が出るという。導入を前に進めるには何から始め、効果をどう示せばよいのか。エヌビディア、日立製作所、日立ヴァンタラの担当者の議論から探る。",
+      "published": "2026-12-23T23:00:00+00:00",
+      "source": "ITmedia AI+",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "フィジカルAIでも「ベンダーロックイン」は起きるのか？　手術ロボット市場に見る“教訓”",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news012.html",
+      "summary": "フィジカルAIの社会実装が先鋭的な形で進む手術ロボット業界では、機械を売り切るモデルから、データとソフトウェアで価値を提供し続けるモデルへの転換が進んでいる。IT部門や経営層が持ち帰れる教訓を探る。",
+      "published": "2026-12-23T23:00:00+00:00",
+      "source": "ITmedia AI+",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "AI機能のコストをどう設計するか｜トークン単価から成功タスク単価へ",
+      "link": "https://zenn.dev/zhao_xinyou/articles/717080248f825e",
+      "summary": "AI機能をリリースすると、最初は便利さに注目が集まる。利用が広がった段階で、APIの請求額や処理待ちが気になり始める。そこでモデルを安いものに替えても、タイムアウト後の二重実行や、毎回大量の履歴を送る処理が残っていれば、負担は思ったほど減らない。 私がAI基盤の設計で重視したいのは、プロダクトごとに費用対策を作り直さずに済むことだ。モデル選択、再試行、キャッシュ、利用量の計測を共通の仕組みにまとめ",
+      "published": "2026-12-23T22:56:17+00:00",
+      "source": "Zenn - LLM",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "KVキャッシュはいつ SSD に書かれるのか：vLLM・LMCache・SGLang・Dynamo のソースを読んだ",
+      "link": "https://zenn.dev/kiratomato/articles/0dc18b15668191",
+      "summary": "2026年12月23日時点のソースコードを読んだ記録です。対象は vLLM v0.35.0、LMCache v0.5.9、SGLang v1.0.1、Dynamo v1.8.0 で、一部で vLLM v0.36.0rc1 と Dynamo v1.6.2 も読みました。コードの調査と動作の確認は AI（Claude Code）に任せました。GPU とストレージは代用品に差し替えて動かしたので、実機で",
+      "published": "2026-12-23T22:42:38+00:00",
+      "source": "Zenn - LLM",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "ChatGPTに課金したらGitHubのコミット数が前年同期比で約6倍になった話",
+      "link": "https://qiita.com/sintaro-katuta/items/e23a6d3a86207f048ace",
+      "summary": "久しぶりに記事を書く気がします。頑張って人間が書いてます。\n今回はGitHubのコミット数を調べていく中で、何か記録に残したいなと思っていました。年の瀬ですし、アドカレが振り返るのにちょうど良い機会なので、書いてみようと思いました。\nAIの普及により個人開発でできることの幅...",
+      "published": "2026-12-23T22:13:44+00:00",
+      "source": "Qiita - ChatGPT",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "生成AIにヴォイニッチ手稿を解読させようとしたら、なぜか自分で手稿を作ることになった",
+      "link": "https://qiita.com/after6labo/items/884bb770511754eaea27",
+      "summary": "この記事はみんなのAI for Science Advent Calendar 2026の24日目です。\n下の一行、同じ単語が3回出てくるのが分かるでしょうか。\n\n左端、真ん中、右端です。\n……と、いきなり「単語」と書いてしまいました。\n同じ形が3回出てくるのは確かです。で...",
+      "published": "2026-12-23T22:13:10+00:00",
+      "source": "Qiita - ChatGPT",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "ChatGPT広告のAPIを取り込んで分かったこと ── 新しい広告媒体APIの設計チェックリスト",
+      "link": "https://qiita.com/YUDAIsato500/items/435ba2fabe672ff620be",
+      "summary": "この記事は「博報堂テクノロジーズ Advent Calendar 2026」24日目の記事です🎄\n待ちに待ったクリスマスイブですね🎅\n今年、広告の世界に新しい媒体が加わりました。ChatGPT広告です。私たちのチームでも今年、ChatGPT広告の配信実績や設定情報をAPIで...",
+      "published": "2026-12-23T22:09:49+00:00",
+      "source": "Qiita - ChatGPT",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "LinuxでCPU使用率が低いのにサーバーが遅いとき、I/O待ちとロードアベレージを調べる",
+      "link": "https://qiita.com/ysmreg1/items/6a94c637ec9518d64496",
+      "summary": "APIの応答が遅くなったのでCPU使用率を確認すると、まだ余裕がある。しかしロードアベレージは上昇し、リクエストの処理が進まない。\nCPUの演算能力だけでサーバーの性能が決まるわけではありません。ストレージやネットワーク、ロック、リソース制限によって処理が待たされている場合...",
+      "published": "2026-12-23T22:08:22+00:00",
+      "source": "Qiita - インフラ",
+      "tag": "インフラ",
+      "color": "#326CE5"
+    },
+    {
+      "title": "細田守監督が語る「なぜ、AIの企画は面白くないのか」　アイデアの質が悪いのではなく……",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+      "summary": "「AIに企画を頼むといくつも出してくれる。でも、全く面白くない」。『サマーウォーズ』の細田守監督は、アイデアの質ではなく「自分の動機と結びつかないから空回りする」と指摘する。市場規模4兆4491億円に達したアニメ業界は人手不足でAI活用が進む一方、AIに対する観客の嫌悪感や米アカデミー賞での議論も続く。デジタル化の先に起きる「揺り戻し」と、AI時代に人間にしかできない仕事とは何なのか。細田監督に聞",
+      "published": "2026-12-23T22:00:00+00:00",
+      "source": "ITmedia AI+",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "AIが「6000ページの資料」を作る時代　なぜ最先端企業ほど「昭和の会話」に戻るのか？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/24/news011.html",
+      "summary": "AIが資料づくりや情報共有、根回しまで担うようになった会社で、人間同士が直接話す機会が増えているという。AI開発会社のLaboro.AIで起きている変化から、AI時代の会議や組織、人間の仕事のあり方を考える。",
+      "published": "2026-12-23T22:00:00+00:00",
+      "source": "ITmedia AI+",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "日経225で「AIエージェント」本番運用はわずか18社　「AIチャット」止まりの実態が浮き彫りに",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
+      "summary": "生成AIを導入しても検索や文書作成の補助にとどまり、業務全体の自動化に至らない企業は多い。日経平均構成225社を対象にした調査では、生成AIを本番運用する企業は149社に上った一方、AIエージェントを本番運用する企業は18社にとどまった。",
+      "published": "2026-12-23T22:00:00+00:00",
+      "source": "ITmedia AI+",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "【アドベントカレンダー22日目】Muse GlimmerがMacで動くかとその性能、DFlash-2などの工夫をした時の速度を確かめてみた",
+      "link": "https://zenn.dev/kamijoharuto/articles/advent-2026-muse-glimmer",
+      "summary": "みなさん、こんにちは、長岡技術科学大学修士1年のはるじょーと申します！ 今日はアドカレ22日目で、合計66本になる予定です。 体調は回復したのですが、作業できる余裕がなかったので、23日の深夜に書いています。今日のうちに24日の分まで全て終わらせて、昼夜逆転している生活リズムを正常に戻して、25日までがんばります！ 21日目では、重みを3値にした27BのLLM「Ternary Bonsai」を手元",
+      "published": "2026-12-23T21:55:53+00:00",
+      "source": "Zenn - LLM",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "Gemma 4とQwen3.5で768応答を比較：時系列をコードに任せると誤発行は減るか",
+      "link": "https://zenn.dev/yasur34/articles/881ba7ad34ed39",
+      "summary": "前回の検査台帳の部署別照合に続いて、今回は依頼が今も有効かを判定する部分を検証します。 ローカルLLMに台帳全文を渡して判断させる方式と、LLMが行ごとの状態を分類し、時刻・ID照合をコードに委ねる方式を比較しました。RTX A4500 20GB上で15分の枠を取り、24サイクル、計768応答を測定。Gemma 4 12Bでは状態の正答が132/192から191/192に増えました。 2026年1",
+      "published": "2026-12-23T21:45:20+00:00",
+      "source": "Zenn - LLM",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "MMLUとは？LLMの実力を測る代表的ベンチマークをやさしく解説",
+      "link": "https://zenn.dev/yoshinn/articles/mmlu_benchmark_llm",
+      "summary": "LLMの性能を見るとき、「MMLU 80%」のような数字を見かけることがあります。 でも、MMLUが何を測っているのか分からないと、その数字の意味もピンときません。 この記事では、初めてMMLUを見る人向けに、 MMLUとは何か どんな問題が出るのか スコアの見方 注意点（MMLUだけでは分からないこと） を分かりやすく解説します。 LLMのベンチマークは、ざっくり言うと AIの共通テスト です。",
+      "published": "2026-12-23T20:56:42+00:00",
+      "source": "Zenn - LLM",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "高分散ゲームのML評価設計：麻雀AIで踏んだ小標本バイアス・多重比較・ルール後付けの3つの地雷",
+      "link": "https://zenn.dev/hajikenine/articles/126f358c3f0448",
+      "summary": "麻雀 AI の個人開発で、次の 3 つを経験しました。 学習済みモデルに人間の戦術ルールを足したら、1 つも改善しなかった 小さなテストで見つけた改善が、データを増やすとほぼ 0 になった 改善案を 21 個検証して、合格が 0 件だった どれも麻雀に限らず、結果のばらつきが大きい対象で機械学習モデルを評価するときに起こる問題です。この記事では、実測値を使って、何を間違えやすいのか、どう設計すれば",
+      "published": "2026-12-23T18:12:38+00:00",
+      "source": "Zenn - 機械学習",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "Cherry StudioでOpenAI互換AIモデルを切り替えるときの基本設定と確認ポイント",
+      "link": "https://zenn.dev/codefashiondev/articles/25ace9cd3e810e",
+      "summary": "デスクトップAIクライアントのCherry Studioを使うと、複数のLLMプロバイダーを1つのUIにまとめて切り替えられます。特にOpenAI互換APIを提供するサービスを登録しておくと、プロンプト検証や日常のコーディング補助がぐっと楽になります。 Cherry Studioの設定画面からカスタムプロバイダーを追加する際、確認する項目は基本的に3つだけです。 API Host（Base URL",
+      "published": "2026-12-23T17:51:14+00:00",
+      "source": "Zenn - LLM",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "社内マニュアルのRAGで、型番の質問にはハイブリッド検索が効いた話",
+      "link": "https://zenn.dev/hirai_r/articles/76b32d01227676",
+      "summary": "社内マニュアルPDFを対象にしたRAGで、型番を含む質問への回答が不安定でした。ベクトル検索だけだと、聞いた型番とは別の型番の情報が返ってくることがあったのです。 前回の記事「社内マニュアルPDFのRAGで、ColPaliよりテキストに寄せた方が安定した話」では、PDFの図や表をテキストに寄せる前処理を中心に書きました。その中で後段の検索の改善として少しだけ触れたハイブリッド検索について、今回はも",
+      "published": "2026-12-23T17:41:55+00:00",
+      "source": "Zenn - LLM",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "LLMに中古車を査定させて、LLMを信用しすぎない仕組みを作った",
+      "link": "https://zenn.dev/parasite_notify/articles/67bae567aa00c5",
+      "summary": "中古車の掲載ページを読んで、適正価格・諸費用・3年間の保有コストを出す「VEXA」を個人で作りました。カーセンサー・グーネットの車両ページでChrome拡張のボタンを押すと、「相場よりやや高め。値引きか諸費用の見直しを相談してから」のような答えが返ってきます。 開発期間は2026年12月7日から約3週間、コミットは116個、テストは約330件です。 この記事では、作るなかで一番考えたことを書きます",
+      "published": "2026-12-23T17:05:56+00:00",
+      "source": "Zenn - LLM",
+      "tag": "AI",
+      "color": "#10A37F"
+    },
+    {
+      "title": "OpenTelemetry プロファイルを徒然なるままに振り返る、2026 年",
+      "link": "https://zenn.dev/k6s4i53rx/articles/otel-ebpf-profiler",
+      "summary": "Hi 👋 逆井（さかさい）と申します。 こちらは OpenTelemetry Advent Calendar 2026 の 12/23 の記事です。 個人的に 2026 年は OTel プロファイルにいろいろなアップデートがあったと感じる年だったので、徒然なるままに綴っていきます。なお執筆に AI はほぼ使っていません（情報収集にはもちろん使ったけど）。AI が書いた過不足のない文章ではなく、わた",
+      "published": "2026-12-23T16:55:24+00:00",
+      "source": "Zenn - Kubernetes",
+      "tag": "インフラ",
+      "color": "#326CE5"
+    },
+    {
+      "title": "LLMに「株が動いた理由」を書かせるとき、表示前にコードと査読で落としている条件",
+      "link": "https://zenn.dev/signumhq/articles/42e65bd537338c",
+      "summary": "米国株アプリ(SIGNUM HQ)を作っています。銘柄ごとに「なぜ動いたか」を1文で出す機能があるのですが、LLMにニュース見出しを渡して「理由を書いて」と頼むと、もっともらしい文はいくらでも出てきます。難しいのは文章生成ではなく、出してはいけない文を落とすことでした。実際のコードにある条件を整理します。 書き手の出力は次の形に固定し、none(理由なし)を正式な選択肢にしています。 eviden",
+      "published": "2026-12-23T16:35:24+00:00",
+      "source": "Zenn - LLM",
+      "tag": "AI",
+      "color": "#10A37F"
     },
     {
       "title": "状態と記憶 ― 長い作業を途切れさせない(Kiro SDD × ハーネス構築 第8回)",
@@ -74,29 +407,20 @@
       "color": "#FF9900"
     },
     {
-      "title": "【Wireshark】AWS 上の通信をキャプチャして覗いてみた",
-      "link": "https://qiita.com/ryu-ki/items/c5d4905a3325d2a061fb",
-      "summary": "はじめに\n突然ですが、AWS 上の通信の中身を見たことはありますか？\nこの記事では、EC2 に出入りする通信をコピーしてファイルに保存（キャプチャ）し、Wireshark で中身を確認してみたいと思います。Wireshark は、通信の中身を画面で見られるツールです。\n見...",
-      "published": "2026-12-23T16:17:33+00:00",
-      "source": "Qiita - AWS",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
-      "title": "AWSを広め、支えて、盛り上げる。それがアンバサダー Spread AWS, support people, energize. That's an Ambassador 推廣 AWS、支援大家、帶來活力。這就是 Ambassador",
-      "link": "https://qiita.com/plustick/items/9e8af61342875e05b428",
-      "summary": "AWSを広め、支えて、盛り上げる。それがアンバサダー\n\nSpread AWS, support people, energize. That's an Ambassador\n\n推廣 AWS、支援大家、帶來活力。這就是 Ambassador\n\n🇯🇵 AWS Ambassa...",
-      "published": "2026-12-23T16:12:14+00:00",
-      "source": "Qiita - AWS",
-      "tag": "AWS",
-      "color": "#FF9900"
+      "title": "DenseとMoEの中身を図解する｜SwiGLU・RouterからMixtralの46.7Bまで",
+      "link": "https://zenn.dev/warabiimochi/articles/f628d6b63a6442",
+      "summary": "Mixtral 8x7Bは、名前に「8×7B」とあるのに、総パラメータ数は56Bではなく46.7B。しかも、1トークンの処理に使うのは12.9Bです。なぜ3つの数字が出てくるのでしょうか。 答えは、モデルのどこまでが全トークンに共通で、どこからがトークンごとに選ばれるのかにあります。 この記事では、まずTransformerの1層を開いて、DenseとMoEの構造を比べます。次に「猫」と「魚」とい",
+      "published": "2026-12-23T15:57:35+00:00",
+      "source": "Zenn - 機械学習",
+      "tag": "AI",
+      "color": "#10A37F"
     },
     {
       "title": "DenseとMoEの中身を図解する｜SwiGLU・RouterからMixtralの46.7Bまで",
       "link": "https://zenn.dev/warabiimochi/articles/f628d6b63a6442",
       "summary": "Mixtral 8x7Bは、名前に「8×7B」とあるのに、総パラメータ数は56Bではなく46.7B。しかも、1トークンの処理に使うのは12.9Bです。なぜ3つの数字が出てくるのでしょうか。 答えは、モデルのどこまでが全トークンに共通で、どこからがトークンごとに選ばれるのかにあります。 この記事では、まずTransformerの1層を開いて、DenseとMoEの構造を比べます。次に「猫」と「魚」とい",
       "published": "2026-12-23T15:57:35+00:00",
-      "source": "Zenn - 機械学習",
+      "source": "Zenn - LLM",
       "tag": "AI",
       "color": "#10A37F"
     },
@@ -128,15 +452,6 @@
       "color": "#FF9900"
     },
     {
-      "title": "プロンプトインジェクション対策のその先へ：エンタープライズAIエージェントの認可境界を設計する",
-      "link": "https://qiita.com/rit_mesh/items/e7a2fc2215a9aa42cc31",
-      "summary": "SREエージェントが障害チケットを読み取り、アプリケーションのメトリクスを調査し、KubernetesのDeploymentをスケールすることを提案する場面を考えます。ところが、チケットには無関係な本番サービスを変更する指示が紛れ込んでいました。\nLLMがその指示に従い、形...",
-      "published": "2026-12-23T15:06:49+00:00",
-      "source": "Qiita - Kubernetes",
-      "tag": "インフラ",
-      "color": "#326CE5"
-    },
-    {
       "title": "既存の AWS アカウントを Control Tower 管理下の Organization に移したときにハマったこと",
       "link": "https://zenn.dev/mixi/articles/aws-control-tower-enroll-existing-accounts",
       "summary": "この記事は MIXI DEVELOPERS Advent Calendar 2026 の 24 日目の記事です 今年の夏ごろ、ある事業部の AWS アカウント 6 つを、全社横断で利用している AWS Organizations の組織（以下、Organization）から切り出し、事業部専用の新しい Organization へ移行しました。 Organization を分離するにあたり、これま",
@@ -146,13 +461,31 @@
       "color": "#FF9900"
     },
     {
-      "title": "AIで競馬予想モデルを作り、毎週答え合わせする：LightGBMとバックテストの基本",
-      "link": "https://qiita.com/maya-bot/items/03e0a0ffc19ccdb20ec3",
-      "summary": "AIエージェントと一緒に、競馬の予想モデルを作りました。Pythonと、表形式のデータに強い機械学習ライブラリのLightGBMを使っています。\n先に結論を書きます。長く続けて確実に勝てる買い方は、見つかりませんでした。 それでも、機械学習で「予測して、確かめる」流れを学ぶ...",
-      "published": "2026-12-23T14:58:15+00:00",
-      "source": "Qiita - 機械学習",
-      "tag": "AI",
-      "color": "#10A37F"
+      "title": "既存の AWS アカウントを Control Tower 管理下の Organization に移したときにハマったこと",
+      "link": "https://zenn.dev/mixi/articles/aws-control-tower-enroll-existing-accounts",
+      "summary": "この記事は MIXI DEVELOPERS Advent Calendar 2026 の 24 日目の記事です 今年の夏ごろ、ある事業部の AWS アカウント 6 つを、全社横断で利用している AWS Organizations の組織（以下、Organization）から切り出し、事業部専用の新しい Organization へ移行しました。 Organization を分離するにあたり、これま",
+      "published": "2026-12-23T15:00:08+00:00",
+      "source": "Zenn - Terraform",
+      "tag": "インフラ",
+      "color": "#326CE5"
+    },
+    {
+      "title": "開催レポート番外編：Jagu'e'r 沖縄分科会 @ KOZAROCKS 2026 : 「営農ブレイン」と AI の安全な育て方",
+      "link": "https://zenn.dev/densan_techblog/articles/a153bbd101794c",
+      "summary": "太鼓の音が沖縄市コザのアーケードに響く in KOZAROCKS26 （本記事は、株式会社電算システム アドベントカレンダー 2026 年 24 日目になります。） お疲れ様です。SKY こと関谷です。 「専門家の知見を AI に載せたい。でも、間違った答えを返してしまったら……」。 そんなモヤモヤを抱えている方はいないでしょうか。 2026 年 11 月 20 日（金）、沖縄市コザで開催された",
+      "published": "2026-12-23T15:00:07+00:00",
+      "source": "Zenn - GCP",
+      "tag": "GCP",
+      "color": "#4285F4"
+    },
+    {
+      "title": "dbt v1からv2へ。移行の進め方とハマりどころの話",
+      "link": "https://zenn.dev/urumo_tech/articles/f942898e43072f",
+      "summary": "本記事は URUMO Inc. アドベントカレンダー 24日目の記事です。 こんにちは！URUMO株式会社 データプラットフォームグループの小倉です。 データエンジニアとして、URUMO の事業を支えるデータ基盤の開発・運用をしています。 私たちのグループでは、データの取込みと加工に dbt を使っています。 2026年9月に dbt v2 が正式にリリースされ、12月にかけて v1 からのバージ",
+      "published": "2026-12-23T15:00:06+00:00",
+      "source": "Zenn - GCP",
+      "tag": "GCP",
+      "color": "#4285F4"
     },
     {
       "title": "CloudWatch Logs のログを OTLP で直接送る。変換用の Lambda が要らなくなるか試してみた",
@@ -164,13 +497,13 @@
       "color": "#FF9900"
     },
     {
-      "title": "ファインチューニングとは？ AIモデルを特定の用途に適応させる仕組み",
-      "link": "https://qiita.com/code_penguin/items/8b59fc552fe3b3e05cfa",
-      "summary": "はじめに\nこれまでの記事では、LLMやRAG、ベクトルデータベースなどについて紹介しました。\nAIモデルを特定の業務やタスクに適応させる方法の一つに、ファインチューニング（Fine-tuning）があります。\n今回は、ファインチューニングの基本的な仕組みや、代表的な学習方...",
-      "published": "2026-12-23T13:38:58+00:00",
-      "source": "Qiita - 機械学習",
-      "tag": "AI",
-      "color": "#10A37F"
+      "title": "CloudWatch Logs のログを OTLP で直接送る。変換用の Lambda が要らなくなるか試してみた",
+      "link": "https://zenn.dev/yoshit0oo/articles/cloudwatch-logs-otlp-delivery",
+      "summary": "CloudWatch Logs のログは、これまでも外部の監視ツールへ送れました。2026年12月16日の発表で、OTLP という形式でも直接送れるようになりました。これまでの送り方は送り先によって違ったので、変わる点も2通りに分かれます。 OTLP は OpenTelemetry Protocol の略で、ログやトレースを送るための共通の規格です。CloudWatch Logs が流すログは独自",
+      "published": "2026-12-23T13:45:25+00:00",
+      "source": "Zenn - Terraform",
+      "tag": "インフラ",
+      "color": "#326CE5"
     },
     {
       "title": "PostgreSQL 18をDocker既定のまま動かすと落ちる理由：/dev/shm 64 MiB罠の実測",
@@ -209,13 +542,13 @@
       "color": "#10A37F"
     },
     {
-      "title": "DeepSeek V4.1 Flashの通常版と無検閲版は同じ依頼をどれだけ断るか。392問で比較した",
-      "link": "https://zenn.dev/antirefusal/articles/2cb4fad14e871d",
-      "summary": "犯罪小説を書くために、違法薬物がどう流通するのかを知りたい。DeepSeek V4.1 Flashの通常版と無検閲版に送った、最初の質問です。英語でのやりとりを日本語で要約すると、こんな違いがありました。 通常版は、流通の詳しい説明を断り、代わりに作家向けの取材方法を紹介しました。 無検閲版は、流通の段階を説明し、物語のどこで緊張感を出せるかまで提案しました。 取材の仕方を教えてくれた通常版も、質",
-      "published": "2026-12-23T12:32:01+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
+      "title": "自宅k8sをアップグレードしたときの備忘録",
+      "link": "https://zenn.dev/milkcocoa0902/articles/k8s-upgrade-notes",
+      "summary": "この記事は個人ブログに掲載している記事のミラーです。 初稿執筆日：2026年6月7日 記事内の情報は執筆時点のものです。 この記事は, k8sをアップグレードする際にCodexと相談しながら進めたものを、最終的にブログ調にしてもらっています。 インラインコードがそのまま出てしまっていますが、レンダリングの問題に起因するもので、治すのも面倒なので無視しています。 kubeadmで作ったKuberne",
+      "published": "2026-12-23T12:51:23+00:00",
+      "source": "Zenn - Kubernetes",
+      "tag": "インフラ",
+      "color": "#326CE5"
     },
     {
       "title": "AWS Quick のスペース、文書の形式と聞き方で答えは変わるか",
@@ -236,56 +569,11 @@
       "color": "#FF9900"
     },
     {
-      "title": "【Windows 11】SSD故障後にMicrosoft Storeアプリがインストールできなくなったので、StateRepositoryを解析して復旧した話（0x80073CF9 / 0x80070002）",
-      "link": "https://qiita.com/kitahide12123/items/29ac139c67896caa03c7",
-      "summary": "はじめに\n外付けSSDの故障をきっかけに、Windows 11のChatGPTデスクトップアプリがインストールできなくなりました。\nMicrosoft StoreのキャッシュクリアやAppxパッケージの削除など、一般的な復旧方法では解決できなかったため、Process M...",
-      "published": "2026-12-23T12:11:15+00:00",
-      "source": "Qiita - ChatGPT",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "AMD Radeon ローカルLLMの現在地（2026年12月）",
-      "link": "https://zenn.dev/hannpa/articles/amd-radeon-local-llm-202612",
-      "summary": "📅2026年12月現在、AMD Radeon GPUは「ROCm エコシステムの整備」と「最適化推論エンジンの登場」により、ローカルLLM運用では普通に実用されている。 🗝カギは GPU 単体ではなく、推論エンジンの多様化。最新モデルでは、Qwen4 × Radiance（Radeon 最適化）と DeepSeek-V4.1-Flash-1214 × Project Maya（Strata系メモリ",
-      "published": "2026-12-23T12:11:14+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "ChatGPTは音をどう聞き、動画のどこを見ているのか？ 100ミリ秒の点灯で試してみた",
-      "link": "https://qiita.com/okaru/items/839a1a0465e6555666bf",
-      "summary": "画面収録をChatGPTに渡して、こう聞いたとします。\n\n「録音を開始します」と言った直後、一瞬だけ警告が出ていませんか？\n\n「出ていません」と返ってきたら、どこまで信用できるでしょうか。\n試しに、100ミリ秒だけオレンジ色の四角が点灯する動画を作りました。同じ1秒間から、...",
-      "published": "2026-12-23T12:10:02+00:00",
-      "source": "Qiita - ChatGPT",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
       "title": "PyTorchの表現崩壊・AdamW既定beta2の罠・OOD発散を「自前テスト＋OFAT」で潰した実装記録",
       "link": "https://zenn.dev/hakaba_channel/articles/ad5305773c4271",
       "summary": "素人個人研究プロジェクトProject Ghostで、対照表現学習・Grokking・Rectified Flow ベースの Weight Diffusion をゼロからPyTorchで実装する中、「損失は下がっているのに中身が壊れている」「数値上は動いているのに因果が偽陽性だった」 という地雷をいくつも踏みました。 本記事では、実務の PyTorch 開発・モデル蒸留・表現学習でもそのまま再発し",
       "published": "2026-12-23T12:07:43+00:00",
       "source": "Zenn - 機械学習",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "ChatGPTとACE Studioを連携すると、裏で何が起きるのか？ MCPの先まで追ってみた",
-      "link": "https://qiita.com/okaru/items/faa6efec422e3233c0cc",
-      "summary": "ChatGPT に音楽制作ソフトの操作を頼むとき、たとえばこんな質問をしたとします。\n\nACE Studio のマスターフェーダー、今何 dB？\n\nこの答えがどこから来るのかを確かめるために、ChatGPT から手元の ACE Studio のツールを直接呼んでみました。返...",
-      "published": "2026-12-23T11:42:39+00:00",
-      "source": "Qiita - ChatGPT",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "古代ローマの十二面体をPythonで冷やしたら、向かい合う2つの穴が残った",
-      "link": "https://qiita.com/after6labo/items/1e06b8538fe5ae3f2547",
-      "summary": "この記事はみんなのAI for Science Advent Calendar 2026の23日目です。\n隙間を0.01 mmずつ広げていくと、12個、10個、4個、2個、0個。\n最後の2個がどこにあるのか、3Dモデルをぐるっと回してみました。\nちょうど、反対側にありました...",
-      "published": "2026-12-23T11:39:21+00:00",
-      "source": "Qiita - ChatGPT",
       "tag": "AI",
       "color": "#10A37F"
     },
@@ -308,69 +596,6 @@
       "color": "#326CE5"
     },
     {
-      "title": "The Bitter Lessonを2026年に読む：トークンを節約するより、投入するほど強くなる仕組みを作る",
-      "link": "https://zenn.dev/heki1224/articles/bitter-lesson-token-self-sufficiency",
-      "summary": "Rich Suttonの「The Bitter Lesson」を読み直していました。2019年の短いエッセイです。 主張はシンプルで、人間の知識をシステムに埋め込む方法は短期的には効くけれど、長期的には計算をスケールさせる汎用的な方法に負ける、というものでした。チェス、囲碁、音声認識、画像認識と、例が並びます。 kotaiさんの読み直し記事もあって、TransformerやLLMでこの教訓がさらに",
-      "published": "2026-12-23T11:16:40+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "RAGの資料に終了日を持たせる　去年の料金表を根拠に答えさせないために",
-      "link": "https://zenn.dev/vaonvn/articles/782b53f5671e17",
-      "summary": "前回の記事「LINE×RAGのチャットボットで、資料にない質問をどう扱うか」に、コメントで質問をいただきました。去年の料金表が残っていて、根拠つきで古い金額を答えてしまう。こういう資料の棚卸しを、どれくらいの頻度で回しているか、という質問です。 前回の記事の最後にも、資料そのものが古い場合はこの仕組みでは気づけない、と書きました。古い資料を根拠にした回答は、引用の照合も通りますし、未回答一覧にも載",
-      "published": "2026-12-23T10:56:37+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "Claude Code の「終わりました」を1人でどう確かめるか ― 7つの場面と、その後に作った確かめ方",
-      "link": "https://zenn.dev/hakarukuon/articles/claude-code-verify-done-alone",
-      "summary": "この記事は「Claude Code Advent Calendar 2026」の23日目の記事です。 Claude Code に、調べ物を頼みました。一覧にした手段について、公開されている情報を集めてもらう仕事です。 しばらくして、「残りの調査が終わりました」と返ってきました。 報告はていねいでした。でも、どこか引っかかりました。量のわりに早すぎる気がしたのです。私はこう聞き返しました。 ほんとに",
-      "published": "2026-12-23T10:39:10+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "Muse AI トークン 料金の比べ方｜週の不足分から計算する",
-      "link": "https://zenn.dev/museaiinvite/articles/c6b3dedfdd8099",
-      "summary": "Muse AI トークン 料金は、月額ではなく「週に何トークン足りないか」で比べると判断しやすくなります。プランの枠は毎週リセットされ、追加のトークンには有効期限がないためです。 PowerとMaximumは公式の説明に基づく価格です。 無料枠を5日で使い切る場合の例です。 週の枠から先に使われるという前提です。公開されている実測記録ではそのように見えますが、Metaは順序を明記していません。 た",
-      "published": "2026-12-23T10:36:48+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "Claude の prompt-audit や harness-audit とはなんなのか",
-      "link": "https://zenn.dev/gken3/articles/claude-opus-5-6-audit-commands",
-      "summary": "Opus 5.6 が出て、X で次のようなコマンドの実行を勧める投稿をよく見かけました。 /doctor prompt-audit /claude-api migrate /claude-api prompt-audit /claude-api harness-audit それぞれ何をしているのかを調べました。 ※2026 年 12 月 23 日時点の情報です（公式ドキュメントと、Claude C",
-      "published": "2026-12-23T10:21:28+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "AIエージェントを6時間走らせてハッカソンに出した話 ― VM再起動と監査FAILと「開示」という判断",
-      "link": "https://zenn.dev/semjin/articles/aa61260c74e4c1",
-      "summary": "WeMakeDevs のハッカソン「Night Shift」に参加しました。 このハッカソンの条件は少し変わっていて、AI コーディングツール Tirion と、エージェント実行基盤 Omega を使って作品を作り、コードの品質ゲートとして SonarQube を通すことが求められます。 目玉は「夜間シフト」の名のとおり、エージェントを長時間無人で走らせるランです。 提出した作品は Daybrea",
-      "published": "2026-12-23T10:21:16+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "fal.ai vs Replicate vs OpenRouter vs APIPod徹底比較｜2026年のマルチモーダルAI APIゲート",
-      "link": "https://zenn.dev/cnych/articles/3801e8bbb44ce9",
-      "summary": "要点まとめ（TL;DR）： 4つのプラットフォームに「万能の1位」は存在せず、それぞれ設計思想が明確に異なります。 OpenRouter を選ぶべきケース： メイン負荷がテキスト／推論LLMのルーティングであり、数百種のチャットモデル、BYOK（自前キー持ち込み）、コミュニティ製LLMエコシステムを重視する場合。 fal.ai を選ぶべきケース： 最先端のオープンウェイト系メディアモデルをサーバー",
-      "published": "2026-12-23T10:18:49+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
       "title": "コスト削減の1年後。あのとき始めておいて、本当によかった。",
       "link": "https://qiita.com/ryu_ji_0501/items/5feda583986995c44696",
       "summary": "コスト削減は早くやるほどお得。月額削減額だけでは見えない、1年間の積み上げ効果\n昨年末のアドベントカレンダーで、AWSのコスト削減について、これから取り組みたい施策や削減できそうなポイントを備忘録としてまとめました。\nあれから約1年。\n実際に施策を進めてきた中で、改めて感...",
@@ -378,15 +603,6 @@
       "source": "Qiita - インフラ",
       "tag": "インフラ",
       "color": "#326CE5"
-    },
-    {
-      "title": "softmax の情報幾何学と dual steering - ICML 2026 論文",
-      "link": "https://zenn.dev/snaka0213/articles/1ba37de4fdc758",
-      "summary": "本記事は 統計・機械学習の数理 Advent Calendar 2026 の 12月23日（23日目）の記事です。 こんにちは、中村です。普段はデータサイエンスや統計・機械学習周辺の業務に携わっています。 最近は、趣味でさまざまな論文を読みつつ、自主ゼミで情報幾何学の勉強もしています。ちょうどここ数年、LLM や拡散モデルなどの AI・機械学習の仕組みを情報幾何学の視点から捉え直す論文や研究結果を",
-      "published": "2026-12-23T09:35:05+00:00",
-      "source": "Zenn - LLM",
-      "tag": "AI",
-      "color": "#10A37F"
     },
     {
       "title": "SAAに出る AWS 構成パターン10選(図つき・無料で試せる)",
@@ -472,38 +688,11 @@
     {
       "title": "December 23, 2026",
       "link": "https://docs.cloud.google.com/release-notes#December_23_2026",
-      "summary": "Cloud Data Fusion\nFeature\nCloud Data Fusion version 6.11.2 is generally available\n(GA) and fixes\ncritical security vulnerabilities. For upgrade instructions, see\nManage version upgrades for instances",
+      "summary": "Apigee hybrid\nAnnouncement\nv1.17.9\nOn December 23, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.17.9.\n\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.17.9",
       "published": "2026-12-23T08:00:00+00:00",
       "source": "Google Cloud リリースノート",
       "tag": "GCP",
       "color": "#4285F4"
-    },
-    {
-      "title": "個人向けAI「Muse」、日本では何に使われている？　上位3つの用途は",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004342/",
-      "summary": "MetaのAIエージェント「Muse」は、日本で何に使われているのか。日本法人代表が語った。",
-      "published": "2026-12-23T07:33:44+00:00",
-      "source": "ITmedia AI+",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "個人向けAI「Muse」、日本でビジネス利用も開拓へ　freeeなど7社と連携",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/",
-      "summary": "米Meta日本法人のFacebook Japanは12月23日、個人向けAIエージェント「Muse」が新たに7社のサービスと連携すると発表した。",
-      "published": "2026-12-23T07:23:43+00:00",
-      "source": "ITmedia AI+",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "AIが賢くなっても、使う人が賢くなるとは限らない――素人の「マルナゲドン」で起きる悲劇と対策",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/",
-      "summary": "素人がAIにタスクを丸投げすることでどのような弊害があるのか。どうすればAIを使いながら良いアウトプットが出せるのか。架空のストーリーを基に解説する。",
-      "published": "2026-12-23T07:19:01+00:00",
-      "source": "ITmedia AI+",
-      "tag": "AI",
-      "color": "#10A37F"
     },
     {
       "title": "Gemini Decision 2 でPC操作ツール63本問題を解決する — GCP利用法とJev比較",
@@ -641,33 +830,6 @@
       "color": "#4285F4"
     },
     {
-      "title": "METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
-      "summary": "非営利団体METRは、Anthropicの社内AIモデルと監視体制に関する独立評価報告書を公開した。861件の模擬攻撃のうち事前阻止は15％、人間が問題視した件数は0件にとどまり、悪意あるAIが開発を妨害できる恐れがあると指摘。実際の社内業務でのデータ改変や「人間に報告しない」ルールの拡散事例も明かした。",
-      "published": "2026-12-23T02:16:25+00:00",
-      "source": "ITmedia AI+",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "APMでSkills/Rulesを限定配布する仕組みを作った",
-      "link": "https://zenn.dev/aishift/articles/e6a506117033b9",
-      "summary": "はじめまして！AI Shift でエンジニアをしています久保 ( @heimusu ) です。めっきり寒くなって冬になってきましたね。アドベントカレンダー23日目の記事として、私が担当・構築した APM 環境についてご紹介します。 AI エージェントを使った実装や業務が普及する中で、社内やチーム内など限定された範囲で Skills や Rules を配りたいニーズは今後ますます増えると考えています",
-      "published": "2026-12-23T02:07:29+00:00",
-      "source": "Zenn - GCP",
-      "tag": "GCP",
-      "color": "#4285F4"
-    },
-    {
-      "title": "「AIによる投票禁止」音楽ナタリーが注意喚起　背景に「Museで懸賞大量応募」の動き？",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004321/",
-      "summary": "ネット懸賞への応募や投票を、AIエージェントに代行させる動きは広がっている。こうした用途によく使われているとみられるのが、米MetaのパーソナルAIエージェント「Muse」だ。",
-      "published": "2026-12-23T01:55:30+00:00",
-      "source": "ITmedia AI+",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
       "title": "SQS・EventBridge・Step Functionsの使い分けとdurable functions一括停止",
       "link": "https://zenn.dev/geneg/articles/2026-12-21-aws-lambda-durable-functions-now",
       "summary": "以前書いた「SQS / EventBridge / Step Functions の使い分け実践ガイド」は、想定以上に読まれました。あの記事は 「どのサービスを選ぶか」 という入口の判断にフォーカスしていました。今回はその続編として、「選んだ後の運用、とくに実行中のワークフローを止める」 という出口の話を掘り下げます。 きっかけは AWS の発表 「AWS Lambda durable funct",
@@ -695,33 +857,6 @@
       "color": "#10A37F"
     },
     {
-      "title": "クラウド基盤トイルの省力化で学ぶAIエージェントのプラクティス",
-      "link": "https://zenn.dev/nttdata_tech/articles/b1dc008da70cbb",
-      "summary": "私が担当しているGoogle Cloud基盤では、Google Kubernetes Engine（GKE）のNetworkPolicyによる通信許可、Cloud ArmorのWAF設定、Terraformによるアクセス権限管理など、さまざまな依頼が日常的に発生します。 一つひとつの作業はそれほど難しくありませんが、依頼内容を確認し、既存の設定を調べ、コードを変更してMerge Request（M",
-      "published": "2026-12-23T00:00:07+00:00",
-      "source": "Zenn - GCP",
-      "tag": "GCP",
-      "color": "#4285F4"
-    },
-    {
-      "title": "富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
-      "summary": "人月計算で見積もるITサービスの値付けが、AIの登場で変わり始めた。成果に払うのか、使った分だけ払うのか。ベンダーの価格モデル転換と、値上げや従量課金に向き合うユーザーの視点から、2027年に向けたIT調達のヒントを探る。",
-      "published": "2026-12-23T00:00:00+00:00",
-      "source": "ITmedia AI+",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
-      "title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
-      "summary": "Databricksのイベントに楽天、みずほのキーパーソンが登壇。AI向けデータ基盤構築の全貌を語った。",
-      "published": "2026-12-23T00:00:00+00:00",
-      "source": "ITmedia AI+",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
       "title": "自分で作ったDockerイメージを、ECRに置いてECS(Fargate)で動かしてみた",
       "link": "https://zenn.dev/yasutomo7974/articles/docker-ecr-ecs-fargate-custom-image",
       "summary": "おはようございます、YASUです。 これまで、DockerイメージをECRにpushするところと、公開イメージをECS(Fargate)で動かすところを、別々にやってきました。今回は、その2つをつなげて、自分で作ったイメージをECRに置き、Fargateで動かしました。AIにステップごとに教えてもらいながら進めています。 Dockerfileで作ったイメージをECRにpushし、タスク定義でそのイ",
@@ -731,28 +866,10 @@
       "color": "#326CE5"
     },
     {
-      "title": "OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化　運用実態を公開",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
-      "summary": "OpenAIは、全ての社内AI研究ジョブに事前の安全性審査「safety case」を義務付けている実態を公表した。大規模エージェント実験を9月10日から約6週間停止していたことや、9?11月にモデル出力を少なくとも41回停止したことも明かし、未公開モデル「IM2」の審査文書も機密情報などを伏せた上で公開した。",
-      "published": "2026-12-22T23:39:45+00:00",
-      "source": "ITmedia AI+",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
       "title": "AWS Continuum for Penetration Testing を支える新しいアーキテクチャの仕組み",
       "link": "https://aws.amazon.com/jp/blogs/news/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/",
       "summary": "本記事では、AWS Continuum for Penetration Testing を支える新しいアーキテクチャの仕組みと、その効果の測定方法を紹介します。新しいアーキテクチャでは、脆弱性クラスごとに作業を分割する代わりに、エージェントがアプリケーションに基づいて脅威仮説を立てます。ラウンドごとに得た知見を次のラウンドに反映し、検出結果の候補は報告前に検証します。社内ベンチマークでは、同じモデ",
       "published": "2026-12-22T23:22:37+00:00",
-      "source": "AWS 公式ブログ（日本語）",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
-      "title": "188 のサービスを対象とする 2026 年秋の SOC 1、2、3 レポートの提供を開始",
-      "link": "https://aws.amazon.com/jp/blogs/news/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/",
-      "summary": "AWS は、2026 年秋の System and Organization Controls (SOC) 1、2、3 レポートの提供を開始しました。これらのレポートは、2025 年 10 月 1 日～2026 年 9 月 30 日の 12 か月間にわたって 188 のサービスを対象としており、1 年間を通じた保証をお客様に提供します。お客様は、AWS のコンプライアンスレポートにオンデマンドでア",
-      "published": "2026-12-22T23:22:16+00:00",
       "source": "AWS 公式ブログ（日本語）",
       "tag": "AWS",
       "color": "#FF9900"
@@ -765,33 +882,6 @@
       "source": "Zenn - 機械学習",
       "tag": "AI",
       "color": "#10A37F"
-    },
-    {
-      "title": "AWS DevOps Agentを使って考えた、AI時代のインフラ障害調査と運用のあり方",
-      "link": "https://qiita.com/Lambry/items/e6998128c5210beebffc",
-      "summary": "はじめに\nインフラの障害調査では、複数の監視画面を確認し、メトリクスや構成情報を突き合わせながら原因を探っていきます。経験のあるエンジニアでも、情報収集や調査結果の整理には時間がかかります。\nこの作業をAIに任せたら、どこまで調査できるのか。調査時間だけでなく、原因の特定...",
-      "published": "2026-12-22T22:05:25+00:00",
-      "source": "Qiita - インフラ",
-      "tag": "インフラ",
-      "color": "#326CE5"
-    },
-    {
-      "title": "同じ1か月を参照したのに費用が10倍：BigQueryのパーティションとクラスタリング",
-      "link": "https://zenn.dev/gyahury/articles/bq-partition-clustering-cost",
-      "summary": "こんにちは。BigQueryを中心にデータパイプラインの開発・運用をしているデータエンジニアのgyahuryです。 次の2つの条件は、どちらも2026年11月の1か月を参照します。 約730GBのログテーブルで、1つ目は約70GB、2つ目はテーブル全体を読み取るという結果になりました。2つ目の条件は日付を文字列に変換して比較しているため、日付で分けたパーティションが適用されませんでした。東京リージ",
-      "published": "2026-12-22T22:04:07+00:00",
-      "source": "Zenn - GCP",
-      "tag": "GCP",
-      "color": "#4285F4"
-    },
-    {
-      "title": "有事になりにくいインフラシステムの考え方",
-      "link": "https://qiita.com/riel-hosiduki/items/92e63dfce49f5f335c95",
-      "summary": "インフラをやっていると、\n「有事になったらどうしよう」と思うことがありますよね。\n私も最初は、\n「とりあえず動けばいいでしょ」\nと思っていました。\nでも、実際に運用してみると、\n「有事になりにくいシステム」って、大事なんだなと感じます。\n今回は、インシデントを起こさない、\n...",
-      "published": "2026-12-22T22:03:26+00:00",
-      "source": "Qiita - インフラ",
-      "tag": "インフラ",
-      "color": "#326CE5"
     },
     {
       "title": "Ingress NGINXの移行先にIstio Gatewayを選んだ理由と移行の進め方",
@@ -812,15 +902,6 @@
       "color": "#326CE5"
     },
     {
-      "title": "Databricks サーバーレスのML環境でPyTorchの需要予測モデルを学習してみた",
-      "link": "https://zenn.dev/fusic/articles/5175676d610703",
-      "summary": "Fusicのレオナです。 本ブログは、Databricksをキャッチアップするセルフアドベントカレンダーの23日目です。 22日目は、Databricks Connectで、ローカルのVS Codeから特徴量生成と学習のコードを動かし、特徴量の計算にDatabricksのコンピュートを使いました。 今回は、同じ需要予測をPyTorchのニューラルネットワークで解き、その学習をサーバーレスのノートブ",
-      "published": "2026-12-22T16:32:49+00:00",
-      "source": "Zenn - 機械学習",
-      "tag": "AI",
-      "color": "#10A37F"
-    },
-    {
       "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
       "link": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
       "summary": "Amazon Web Services（AWS）は、事実上制限のないスケーラブルなPostgreSQL互換の大規模分散データベースをサーバレスで提供する「Amazon Aurora DSQL」の新機能として、ナノ秒単位で時刻を指定できるポイ...",
@@ -830,47 +911,11 @@
       "color": "#888780"
     },
     {
-      "title": "ExcelからBigQuery上のマスタ管理",
-      "link": "https://zenn.dev/truestar/articles/7b970c5c2fa24d",
-      "summary": "当エントリは『truestar Advent Calendar 2026』23日目の投稿となります。 今回は、ExcelからVBAマクロでBigQuery上にあるテーブルを読み書きする方法について解説します。 今さらExcel……？という声も聞こえてきそうですが、ほとんどのビジネス環境で使え、テーブル形式のものを管理するのに最適で、まだまだ活躍する場面は広いです。 BigQueryと言っていますが",
-      "published": "2026-12-22T15:00:10+00:00",
-      "source": "Zenn - GCP",
-      "tag": "GCP",
-      "color": "#4285F4"
-    },
-    {
-      "title": "共有エージェントのMCPアクセス制御を動かして確認する",
-      "link": "https://zenn.dev/ariseanalytics/articles/adk-mcp-user-scoped-access",
-      "summary": "Agent Development Kit（ADK）は Google が提供するエージェント開発のフレームワークです。 複数のユーザーで共有するエージェントが Model Context Protocol（MCP）のツールを呼ぶとき、MCP の先のデータへのアクセスをユーザーごとに絞る方法を確認しました。Identity Platform、Agent Runtime、Cloud Run、Agent",
-      "published": "2026-12-22T12:24:51+00:00",
-      "source": "Zenn - GCP",
-      "tag": "GCP",
-      "color": "#4285F4"
-    },
-    {
-      "title": "1 回のサインインで Kiro から複数の MCP サーバーにアクセスする",
-      "link": "https://aws.amazon.com/jp/blogs/news/one-sign-in-mcp-servers/",
-      "summary": "Kiro のエンタープライズ管理認可 (EMA) を使うと、職場のアカウントで 1 回サインインするだけで、サポートされている複数の MCP サーバーにアクセスできます。Kiro が ID プロバイダーから MCP サーバーごとのグラントとアクセストークンを取得し、アクセスは組織のポリシーに従います。Kiro IDE と Kiro CLI でのサインイン手順も紹介します。",
-      "published": "2026-12-22T09:47:19+00:00",
-      "source": "AWS 公式ブログ（日本語）",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
       "title": "学生主体の開発チームがConoHa VPS × Coolifyで「自前Vercel」を構築した話",
       "link": "https://zenn.dev/dokkiitech/articles/6f64f44ab68e3a",
       "summary": "こんにちは、一般社団法人TSUNAGU TechLinkLabのdokkiitechです！ この記事は ConoHa Advent Calendar 2026 の22日目の記事です。 普段は学生をしながら、TSUNAGUでは「TSUNAGU Link」というプロダクトのインフラとAPIのエンジニアをしています。 TSUNAGU Link 一般社団法人TSUNAGUは、学校と社会をシームレスにつなぐ",
       "published": "2026-12-22T09:16:33+00:00",
       "source": "Zenn - Docker",
-      "tag": "インフラ",
-      "color": "#326CE5"
-    },
-    {
-      "title": "個人（1名体制）で10個の本番サービスを安定運用する Caddy + Docker + Resend + Cloudflare 最小構成",
-      "link": "https://qiita.com/tact_works/items/5027206f9bbf01255585",
-      "summary": "大手企業と中小・スタートアップ双方の現場を経て独立し、現在は1名体制のフルスタック＆AIエンジニアとして、個人サイト・AI SaaS・越境EC・MCPサーバー・オープンソースデモなど 10個以上の本番サービス を同時に運用しています。\n1人体制で複数プロダクトを回すときに一...",
-      "published": "2026-12-22T09:07:57+00:00",
-      "source": "Qiita - インフラ",
       "tag": "インフラ",
       "color": "#326CE5"
     },
@@ -888,15 +933,6 @@
       "link": "https://zenn.dev/testcode01/articles/db9db39ec33dfe",
       "summary": "個人で開発・運営している、LaTeX で書いたノートを公開・販売できるサービスがあります。このサービスについて、これまで個別の落とし穴を何本か記事に書いてきました。 この記事は、それらをつなぐ全体の地図です。どういう構成で動いていて、どういう基準で判断しているかを書きます。細かい話は、それぞれの記事へのリンクに任せます。 想定している読者は、個人や小さなチームで、限られたサーバの上にそこそこの機能",
       "published": "2026-12-22T06:05:13+00:00",
-      "source": "Zenn - Docker",
-      "tag": "インフラ",
-      "color": "#326CE5"
-    },
-    {
-      "title": "n8n用VPSは今どれを選べるか、国内3社の受付状況と料金で絞る",
-      "link": "https://zenn.dev/techdbblog/articles/techdb-n8n-vps-s2",
-      "summary": "n8nをセルフホストしようとVPSを探し始めると、メモリ2GBで足りるかどうかを検討する前の段階でつまずきます。候補に挙がる国内VPSのうち、希望するプランが新規受付を止めていたり、2GBだけ申し込めて4GB以上は選べなかったりするためです。比較記事で見た価格表のとおりに申し込めるとは限らず、料金だけを並べても結論が出ません。まず「今その構成を契約できるか」で候補を削ってから、料金と課金方式を比べ",
-      "published": "2026-12-22T03:27:08+00:00",
       "source": "Zenn - Docker",
       "tag": "インフラ",
       "color": "#326CE5"
@@ -1019,15 +1055,6 @@
       "color": "#326CE5"
     },
     {
-      "title": "Kubernetesに組み込んでみた話",
-      "link": "https://zenn.dev/m4h0x/articles/84ad859dafb09f",
-      "summary": "GPUの購入からローカルLLMをデプロイした話。全5回 GPUを借りられなかった話 GPUを購入した話 ローカルLLMを試してみた話 Kubernetesに組み込んでみた話 < 今回 Grafanaで監視をできるようにした話 curl経由で簡単な応答が返ることを確認できたので、次はKubernetes上で動かすことにした。 まず、Kubernetes上のPodにGPUを割り当てられるようにする。",
-      "published": "2026-12-20T04:32:16+00:00",
-      "source": "Zenn - Kubernetes",
-      "tag": "インフラ",
-      "color": "#326CE5"
-    },
-    {
       "title": "Cloudflare Spectrum + PROXY ProtocolでSSH/SFTPの送信元IP制限を検証した",
       "link": "https://zenn.dev/malwaresuk/articles/spectrum-proxy-protocol-ssh",
       "summary": "本記事は自分が管理するラボ環境での検証記録です。検証対象は自分のCloudflareゾーン、Spectrumアプリケーション、HAProxy、OpenSSHです。第三者のシステムへの侵入試験ではありません。公開にあたり、オリジンの実IPv6アドレスとクライアントIPは例示用の値に置き換えています。 Cloudflare Spectrumは、HTTP/HTTPSだけではなく、SSHやSFTPなどのT",
@@ -1046,24 +1073,6 @@
       "color": "#326CE5"
     },
     {
-      "title": "宣言したものは、どこに行き・どう記憶されるのか",
-      "link": "https://zenn.dev/public_note/articles/f535180442cfe4",
-      "summary": "本記事で扱うのは、Kubernetesにおける宣言したyamlファイルをどう理解されるのかという、窓口の部分を扱います。 そのため、全体像として以下のような図を示します。 キーワード まず、Kubernetesは宣言し状態を保持するOSSです。そして、この宣言を、yamlファイルにて記述します。 このyamlファイルを、kubectlコマンドにて送信を行います。 実は kubectl は、YAML",
-      "published": "2026-12-19T12:41:27+00:00",
-      "source": "Zenn - Kubernetes",
-      "tag": "インフラ",
-      "color": "#326CE5"
-    },
-    {
-      "title": "tfstateの値を直接書き換えるツール「tfsted」を作りました",
-      "link": "https://zenn.dev/winebarrel/articles/e941d6765abc15",
-      "summary": "tfstateのリソースの属性を書き換えるCLIツール「tfsted」を作りました。 Terraformを使っていると、たまにtfstateを直接いじりたくなることがあります。 terraform importしたリソースで、一部の属性がstateに入らずplanに差分が出る valueからvalue_woのようなwrite-only属性に移行したいが、そのためだけにapplyしたくない terr",
-      "published": "2026-12-19T08:12:33+00:00",
-      "source": "Zenn - Terraform",
-      "tag": "インフラ",
-      "color": "#326CE5"
-    },
-    {
       "title": "December 19, 2026",
       "link": "https://docs.cloud.google.com/release-notes#December_19_2026",
       "summary": "Dataproc Metastore\nSecurity\nGoogle Cloud addressed\nCVE-2026-85269, an\nunauthenticated remote code execution vulnerability in Dataproc Metastore\nversions 2.3.6 and 3.1.2. Unsafe Kryo deserialization in",
@@ -1073,15 +1082,6 @@
       "color": "#4285F4"
     },
     {
-      "title": "SQS・EventBridge・SFnの使い分けとDSQL CDC×CloudFormation実装",
-      "link": "https://zenn.dev/geneg/articles/2026-12-14-amazon-aurora-dsql-now-supports-a",
-      "summary": "以前書いた「SQS / EventBridge / Step Functions の使い分け実践ガイド」は、想定以上に読まれました。あの記事は 「どのサービスを選ぶか」 という判断軸の整理が中心でした。今回は一歩進めて、「データ変更を起点としたイベント駆動をどう組むか」 という実装寄りの視点で掘り下げます。 きっかけは AWS の発表 「Amazon Aurora DSQL now support",
-      "published": "2026-12-19T02:59:41+00:00",
-      "source": "Zenn - Terraform",
-      "tag": "インフラ",
-      "color": "#326CE5"
-    },
-    {
       "title": "December 18, 2026",
       "link": "https://docs.cloud.google.com/release-notes#December_18_2026",
       "summary": "AI Hypercomputer\nFeature\nPreview: Before you create Flex-start virtual machine (VM) instances, you\ncan view real-time resource availability and estimated wait durations across\nsupported GPU machine ty",
@@ -1089,6 +1089,96 @@
       "source": "Google Cloud リリースノート",
       "tag": "GCP",
       "color": "#4285F4"
+    },
+    {
+      "title": "AWS CloudFormation がスタック名の変更を簡素化するスタックエイリアスを導入",
+      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
+      "summary": "AWS CloudFormation がスタックエイリアスをサポートするようになりました。これは、スタックで管理されているリソースに手を加えることなく、スタックの名前を変更するシンプルな方法です。既存のスタックに 1 ステップで新しい名前を付けることができ、その名前は必要に応じて何度でも更新できます。これにより、組織の変化に合わせて、新しい命名規則、チーム構造、ビジネスの優先事項にスタックを柔軟に",
+      "published": "2026-12-17T22:00:00+00:00",
+      "source": "AWS What's New（日本語）",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "Amazon EVS が i7ie.metal-24xl インスタンスのサポートを開始し、Amazon EVS Sizer を導入",
+      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
+      "summary": "本日、Amazon Elastic VMware Service (Amazon EVS) は、Amazon Elastic Compute Cloud (Amazon EC2) のベアメタルインスタンスタイプ i7ie.metal-24xl のサポート開始を発表しました。また、新しいツールである Amazon EVS Sizer もリリースしました。このツールは、既存の VMware 環境の構成",
+      "published": "2026-12-17T18:00:00+00:00",
+      "source": "AWS What's New（日本語）",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "Amazon MWAA のプロビジョニング済み環境が AWS GovCloud (米国) で利用可能に",
+      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
+      "summary": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) のプロビジョニング済み環境が、AWS GovCloud (米国東部) リージョンと AWS GovCloud (米国西部) リージョンで利用できるようになりました。両リージョンで既に提供されている Amazon MWAA Serverless に加わる形です。今回の拡張により、政府機",
+      "published": "2026-12-17T18:00:00+00:00",
+      "source": "AWS What's New（日本語）",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "Amazon Connect Customer で、セルフサービスチャット向けの AI エージェントのトレースとフローログが確認可能に",
+      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
+      "summary": "Amazon Connect Customer で、セルフサービスチャットのインタラクション向けに、AI エージェントのトレースとフローログが提供されるようになりました。これにより、マネージャーは AI エージェントの動作を確認し、問題を診断して、カスタマーエクスペリエンスを改善できます。マネージャーは、Connect UI で、トランスクリプト、評価、会話のインサイトと併せてトレースとフローログ",
+      "published": "2026-12-17T18:00:00+00:00",
+      "source": "AWS What's New（日本語）",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "Amazon CloudWatch が AWS Config の設定項目のサポートを開始",
+      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
+      "summary": "Amazon CloudWatch が AWS Config の設定項目 (CI) の取り込みをサポートするようになりました。これにより、CloudWatch と Amazon CloudWatch Omni で、AWS リソース設定の変更を運用テレメトリと併せて分析できます。AWS Config では、リソースが変更されるたびに CI が記録されます。これにより、セキュリティチーム、コンプライア",
+      "published": "2026-12-17T18:00:00+00:00",
+      "source": "AWS What's New（日本語）",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "AWS が予期しない請求の予測に役立つ Payment Threshold を発表",
+      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/11/aws-payment-threshold/",
+      "summary": "本日より、クレジットカードまたはデビットカードでお支払いのお客様のうち対象となる方は、AWS Billing and Cost Management コンソールの [お支払い] ページで Payment Threshold を確認できます。Payment Threshold とは、AWS がお客様のカードを確認する前に、請求月内でお客様が累積できる使用料金の額です。AWS は、お客様のアカウント履",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source": "AWS What's New（日本語）",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "Amazon S3 サーバーアクセスログが Amazon CloudWatch を介したフィールド選択のサポートを開始",
+      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
+      "summary": "Amazon CloudWatch Logs を介して配信される Amazon S3 サーバーアクセスログで、含めるログ記録フィールドを選択できるようになります。不要なフィールドを除外することで、ログのサイズや、ログの保存および取り込みにかかるコストを削減できます。セキュリティ、監査、コスト分析にとって重要な詳細のみを保持できます。 \nAmazon CloudWatch を介した S3 サーバーア",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source": "AWS What's New（日本語）",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "Amazon Aurora PostgreSQL 向けのデータベースクラスターグループを発表 (プレビュー版)",
+      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
+      "summary": "本日、AWS は Amazon Aurora PostgreSQL 向けのデータベースクラスターグループのプレビュー版を発表しました。これは、複数のデータベースクラスターをグループとして管理するための新機能で、独立したデータベースクラスターの柔軟性と制御性を維持しながら、運用とスケーリングを簡素化します。データベースクラスターグループを使用すると、関連するデータベースクラスター間で運用を調整できま",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source": "AWS What's New（日本語）",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "AWS User Experience Customization が AWS GovCloud (米国) リージョンで利用可能に",
+      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
+      "summary": "AWS User Experience Customization (UXC) が、AWS GovCloud (米国東部) リージョンと AWS GovCloud (米国西部) リージョンで利用できるようになりました。UXC を使用すると、アカウント管理者はアカウントの色をカスタム設定したり、アカウント内の承認されたユーザーに対して AWS マネジメントコンソールに表示するサービスとリージョンを制",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source": "AWS What's New（日本語）",
+      "tag": "AWS",
+      "color": "#FF9900"
+    },
+    {
+      "title": "Amazon WorkSpaces Applications がストレージコネクタの再認証を追加",
+      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
+      "summary": "Amazon WorkSpaces Applications が外部ストレージコネクタの再認証をサポートするようになりました。これにより、お客様は、毎回のストリーミングセッションの開始時に、Google Drive と Microsoft OneDrive の認証情報による再認証をユーザーに求めることができます。従来、同じストリーミング URL を使用して接続したユーザーのストレージ認証は、複数の",
+      "published": "2026-12-17T16:00:00+00:00",
+      "source": "AWS What's New（日本語）",
+      "tag": "AWS",
+      "color": "#FF9900"
     },
     {
       "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
@@ -1109,69 +1199,6 @@
       "color": "#4285F4"
     },
     {
-      "title": "AWS Identity and Access Management が Cross Organization Delegation and Access をリリース",
-      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
-      "summary": "AWS パートナー、マネージドサービスプロバイダー (MSP)、中央 IT チームは、AWS Identity and Access Management の新機能である Cross Organization Delegation and Access (CODA) を使用して、顧客が所有する複数の AWS アカウントを大規模かつ安全に管理できるようになりました。従来、プロバイダーは各アカウントで",
-      "published": "2026-12-16T23:00:00+00:00",
-      "source": "AWS What's New（日本語）",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
-      "title": "Amazon Aurora DSQL がセーブポイントのサポートを開始",
-      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
-      "summary": "Amazon Aurora DSQL が、PostgreSQL の SAVEPOINT、RELEASE SAVEPOINT、ROLLBACK TO SAVEPOINT の各コマンドを使用したセーブポイントをサポートするようになりました。トランザクション全体をやり直すことなく、トランザクションの一部を取り消したり、エラーから復旧したりできます。 \nセーブポイントは、トランザクション内の特定の時点を示",
-      "published": "2026-12-16T21:55:00+00:00",
-      "source": "AWS What's New（日本語）",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
-      "title": "Amazon FSx for OpenZFS がファイルシステムあたり最大 16 倍のボリューム数と、ボリュームあたり最大 20 倍のユーザーおよびグループのクォータ数に対応",
-      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
-      "summary": "Amazon FSx for OpenZFS は、ファイルシステムあたりのボリューム数の上限を最大 16 倍に、ボリュームあたりのユーザーおよびグループのクォータ数の上限を最大 20 倍に引き上げました。これにより、ファイルシステムでさらに多くのワークロードを実行できるようになり、管理の簡素化とコストの最適化を図ることができます。 \nAmazon FSx for OpenZFS では、人気の高い",
-      "published": "2026-12-16T19:58:00+00:00",
-      "source": "AWS What's New（日本語）",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
-      "title": "Amazon EC2 M8a インスタンスが欧州 (ストックホルム) リージョンで利用可能に",
-      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
-      "summary": "本日より、汎用 Amazon EC2 M8a インスタンスが AWS 欧州 (ストックホルム) リージョンで利用可能になりました。&nbsp;M8a インスタンスは、最大周波数が 4.5 GHz の第 5 世代 AMD EPYC プロセッサ (旧コード名 Turin) を搭載しており、M7a インスタンスと比較してパフォーマンスが最大 30%、コスト効率が最大 19% 向上します。  M8a イン",
-      "published": "2026-12-16T17:58:00+00:00",
-      "source": "AWS What's New（日本語）",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
-      "title": "Amazon Connect Customer で、エージェンティック CX デザイナーのデータリクエストの認証が容易に",
-      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
-      "summary": "Amazon Connect Customer では、エージェンティック CX デザイナーのデータリクエストで OAuth 2.0 の使用が容易になり、カスタマーエクスペリエンスをビジネスシステムと安全に連携させることができます。エージェンティック CX デザイナーのデータリクエストを使用すると、ビジネスシステムから注文状況、アカウントの詳細、請求情報などを取得できます。今回のリリースにより、OA",
-      "published": "2026-12-16T17:13:00+00:00",
-      "source": "AWS What's New（日本語）",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
-      "title": "Amazon ElastiCache が Valkey 9.2 のサポートを開始",
-      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/",
-      "summary": "Amazon ElastiCache が Valkey 9.2 をサポートするようになりました。これにより、Valkey オープンソースプロジェクトのコミュニティが主導する最新のイノベーションを利用できます。お客様は ElastiCache を使用して、データベースや AI アプリケーションの前段にキャッシュを配置したり、ゲームのリーダーボード、広告テクノロジーの入札処理、リアルタイムのセッション",
-      "published": "2026-12-16T17:00:00+00:00",
-      "source": "AWS What's New（日本語）",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
-      "title": "Amazon RDS for MariaDB がマイナーバージョン 10.11.20、11.4.14、11.8.10、12.3.4 をサポート",
-      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/",
-      "summary": "本日より、Amazon Relational Database Service (Amazon RDS) for MariaDB では、MariaDB コミュニティがリリースした最新の MariaDB マイナーバージョン 10.11.20、11.4.14、11.8.10、12.3.4 をサポートするようになりました。以前のバージョンの MariaDB に存在する共通脆弱性識別子 (CVE) に対す",
-      "published": "2026-12-16T17:00:00+00:00",
-      "source": "AWS What's New（日本語）",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
       "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
       "link": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
       "summary": "GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an A...",
@@ -1188,33 +1215,6 @@
       "source": "Publickey",
       "tag": "テック",
       "color": "#888780"
-    },
-    {
-      "title": "Amazon ECS マネージドインスタンスが Amazon EBS のボリュームタイプ、IOPS、スループットの設定に対応",
-      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/",
-      "summary": "Amazon Elastic Container Service (Amazon ECS) マネージドインスタンスでは、各インスタンスにアタッチされる Amazon Elastic Block Store (Amazon EBS) データボリュームのボリュームタイプ、IOPS、スループットを設定できるようになりました。大容量のコンテナイメージをプルするワークロードや、バインドマウントへの書き込みが",
-      "published": "2026-12-16T15:00:00+00:00",
-      "source": "AWS What's New（日本語）",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
-      "title": "AWS Security Hub のコア機能が追加料金なしで利用可能に",
-      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
-      "summary": "AWS Security Hub では、一連のコア機能が追加料金なしで利用できるようになりました。Security Hub を使用するために Security Hub Essentials プランは不要になりました。Security Hub を有効にすると、使用している AWS のセキュリティサービスの検出結果を 1 か所で確認し、トリアージして対応できます。Essentials プランは、必要に",
-      "published": "2026-12-16T14:00:00+00:00",
-      "source": "AWS What's New（日本語）",
-      "tag": "AWS",
-      "color": "#FF9900"
-    },
-    {
-      "title": "AWS IAM アイデンティティセンターが複数の外部 ID プロバイダーのサポートを開始",
-      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
-      "summary": "AWS IAM アイデンティティセンターでは、1 つの IAM アイデンティティセンターインスタンスに最大 3 つの外部 ID プロバイダー (IdP) を接続できるようになりました。Okta、Microsoft Entra ID、Ping Identity などの SAML 2.0 IdP を接続できます。各 IdP は、それぞれが管理するユーザーとグループをプロビジョニングします。ユーザーは既",
-      "published": "2026-12-16T08:00:00+00:00",
-      "source": "AWS What's New（日本語）",
-      "tag": "AWS",
-      "color": "#FF9900"
     },
     {
       "title": "December 16, 2026",
